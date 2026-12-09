@@ -1,128 +1,71 @@
 
-import {
-  BrowserRouter,
-  Routes,
-  Route,
-  Link,
-} from "react-router-dom";
-
+import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import Navbar from "./components/Navbar";
+import Home from "./pages/Home";
 
-/* Temporary Homepage */
-
-function HomePage() {
-  return (
-    <section className="container section">
-      <p className="eyebrow">
-        Welcome to my portfolio
-      </p>
-
-      <h1 style={{ marginTop: "16px" }}>
-        Denay Stokely
-      </h1>
-
-      <div className="accent-line" />
-
-      <h2>
-        Computer Science & Interdisciplinary Research
-      </h2>
-
-      <p
-        style={{
-          marginTop: "24px",
-          maxWidth: "750px",
-          fontSize: "1.1rem",
-        }}
-      >
-        Exploring the intersection of software engineering,
-        cybersecurity, artificial intelligence, data analytics,
-        and emerging technologies through curiosity,
-        creativity, and innovation.
-      </p>
-
-      <div
-        style={{
-          display: "flex",
-          flexWrap: "wrap",
-          gap: "16px",
-          marginTop: "32px",
-        }}
-      >
-        <Link to="/projects" className="btn btn-primary">
-          Explore My Work
-        </Link>
-
-        <a
-          href="https://github.com/love24-code"
-          className="btn btn-secondary"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          GitHub
-        </a>
-      </div>
-    </section>
-  );
-}
-
-/* Temporary Page Template */
-
+// Temporary page component
 function PlaceholderPage({ title, description }) {
   return (
-    <section className="container section">
-      <p className="eyebrow">
-        Denay Stokely | Portfolio
-      </p>
+    <section className="section">
+      <div className="container">
 
-      <h1 style={{ marginTop: "16px" }}>
-        {title}
-      </h1>
-
-      <div className="accent-line" />
-
-      <p className="section-description">
-        {description}
-      </p>
-
-      <div className="card">
-        <h3>Coming Soon</h3>
-
-        <p style={{ marginTop: "12px" }}>
-          This section is currently under development.
+        <p className="eyebrow">
+          Denay Stokely | Portfolio
         </p>
+
+        <h1 style={{ marginTop: "16px" }}>
+          {title}
+        </h1>
+
+        <div className="accent-line" />
+
+        <p className="section-description">
+          {description}
+        </p>
+
+        <div className="card">
+          <h3>Coming Soon</h3>
+
+          <p style={{ marginTop: "12px" }}>
+            This section is currently under development.
+          </p>
+        </div>
+
       </div>
     </section>
   );
 }
 
-/* Page Not Found */
-
+// Page not found
 function NotFoundPage() {
   return (
-    <section className="container section">
-      <p className="eyebrow">Error 404</p>
+    <section className="section">
+      <div className="container">
 
-      <h1>Page Not Found</h1>
+        <p className="eyebrow">Error 404</p>
 
-      <div className="accent-line" />
+        <h1>Page Not Found</h1>
 
-      <p>
-        The page you are looking for does not exist.
-      </p>
+        <div className="accent-line" />
 
-      <Link
-        to="/"
-        className="btn btn-primary"
-        style={{ marginTop: "24px" }}
-      >
-        Return Home
-      </Link>
+        <p>
+          The page you are looking for does not exist.
+        </p>
+
+        <Link
+          to="/"
+          className="btn btn-primary"
+          style={{ marginTop: "24px" }}
+        >
+          Return Home
+        </Link>
+
+      </div>
     </section>
   );
 }
 
-/* Main Application */
-
+// Main application
 export default function App() {
   return (
     <BrowserRouter>
@@ -130,13 +73,16 @@ export default function App() {
       <Navbar />
 
       <main id="main-content">
+
         <Routes>
 
+          {/* Homepage */}
           <Route
             path="/"
-            element={<HomePage />}
+            element={<Home />}
           />
 
+          {/* About */}
           <Route
             path="/about"
             element={
@@ -147,6 +93,7 @@ export default function App() {
             }
           />
 
+          {/* Projects */}
           <Route
             path="/projects"
             element={
@@ -157,6 +104,7 @@ export default function App() {
             }
           />
 
+          {/* Experience */}
           <Route
             path="/experience"
             element={
@@ -167,6 +115,7 @@ export default function App() {
             }
           />
 
+          {/* Research */}
           <Route
             path="/research"
             element={
@@ -177,6 +126,7 @@ export default function App() {
             }
           />
 
+          {/* Certifications */}
           <Route
             path="/certifications"
             element={
@@ -187,6 +137,7 @@ export default function App() {
             }
           />
 
+          {/* Leadership */}
           <Route
             path="/leadership"
             element={
@@ -197,6 +148,7 @@ export default function App() {
             }
           />
 
+          {/* Education */}
           <Route
             path="/education"
             element={
@@ -207,6 +159,7 @@ export default function App() {
             }
           />
 
+          {/* Contact */}
           <Route
             path="/contact"
             element={
@@ -217,12 +170,14 @@ export default function App() {
             }
           />
 
+          {/* 404 */}
           <Route
             path="*"
             element={<NotFoundPage />}
           />
 
         </Routes>
+
       </main>
 
     </BrowserRouter>

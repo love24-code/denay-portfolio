@@ -1,0 +1,558 @@
+
+/* ========================================
+   HOMEPAGE
+======================================== */
+
+.home-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.home-hero {
+  padding: 100px 0;
+  background: var(--bg-primary);
+}
+
+.hero-container {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  align-items: center;
+  gap: 70px;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-content .eyebrow {
+  margin-bottom: 20px;
+}
+
+.hero-content h1 {
+  font-size: clamp(3rem, 6vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+.hero-content .accent-line {
+  width: 85px;
+  height: 4px;
+  margin: 24px 0;
+}
+
+.hero-subtitle {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-weight: 500;
+  line-height: 1.4;
+  margin-bottom: 24px;
+}
+
+.hero-description {
+  font-size: 1.15rem;
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.hero-background {
+  font-size: 1rem;
+  line-height: 1.8;
+  margin-bottom: 32px;
+}
+
+/* Hero Buttons */
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.hero-buttons .btn {
+  min-height: 48px;
+}
+
+/* Social Media Links */
+
+.hero-socials {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.hero-socials a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--border-color);
+  border-radius: 50%;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  transition: var(--transition);
+}
+
+.hero-socials a:hover {
+  background: var(--brand-crimson);
+  color: #ffffff;
+  border-color: var(--brand-crimson);
+  transform: translateY(-4px);
+}
+
+/* ========================================
+   PROFESSIONAL PHOTOGRAPH
+======================================== */
+
+.hero-image-container {
+  width: 100%;
+  max-width: 400px;
+  justify-self: center;
+  padding: 10px;
+  border: 2px solid var(--brand-gold);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow);
+}
+
+.hero-image-placeholder {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  color: var(--accent-secondary);
+}
+
+.hero-image-placeholder span {
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+.hero-image {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  object-position: center;
+  border-radius: var(--radius-md);
+}
+
+/* ========================================
+   PROFESSIONAL HIGHLIGHTS
+======================================== */
+
+.home-highlights {
+  background: var(--brand-green);
+  border-top: 3px solid var(--brand-gold);
+  border-bottom: 3px solid var(--brand-gold);
+  padding: 42px 0;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.highlight-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 20px;
+  text-align: center;
+}
+
+.highlight-item:not(:last-child) {
+  border-right: 1px solid rgba(201, 169, 110, 0.4);
+}
+
+.highlight-item svg {
+  color: var(--brand-gold);
+}
+
+.highlight-value {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--brand-cream);
+}
+
+.highlight-label {
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--brand-cream);
+}
+
+/* ========================================
+   PROFESSIONAL INTRODUCTION
+======================================== */
+
+.home-introduction {
+  background: var(--bg-primary);
+}
+
+.home-introduction .container {
+  max-width: 1000px;
+}
+
+.home-introduction .eyebrow {
+  margin-bottom: 12px;
+}
+
+.home-introduction p:not(.eyebrow) {
+  max-width: 900px;
+  font-size: 1.1rem;
+  line-height: 1.9;
+  margin-bottom: 20px;
+}
+
+.home-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-primary);
+  font-weight: 600;
+  margin-top: 12px;
+  transition: var(--transition);
+}
+
+.home-text-link:hover {
+  color: var(--accent-secondary);
+  gap: 14px;
+}
+
+/* ========================================
+   AREAS OF EXPERTISE
+======================================== */
+
+.home-expertise {
+  background: var(--bg-secondary);
+}
+
+.home-expertise .eyebrow,
+.home-projects .eyebrow {
+  margin-bottom: 12px;
+}
+
+.expertise-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.expertise-card {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.expertise-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--brand-gold);
+}
+
+.expertise-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  color: var(--accent-primary);
+}
+
+.expertise-card h3 {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.expertise-card p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* ========================================
+   FEATURED PROJECTS
+======================================== */
+
+.home-projects {
+  background: var(--bg-primary);
+}
+
+.featured-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 40px;
+}
+
+.featured-project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 30px;
+  border-top: 4px solid var(--brand-crimson);
+}
+
+.featured-project-card:hover {
+  transform: translateY(-6px);
+  border-color: var(--brand-gold);
+}
+
+.project-category {
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.7px;
+  text-transform: uppercase;
+  color: var(--accent-primary);
+}
+
+.featured-project-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.45rem;
+  line-height: 1.4;
+}
+
+.featured-project-card > p:not(.project-category) {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+/* Technology Tags */
+
+.technology-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.technology-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.featured-project-card .home-text-link {
+  margin-top: 4px;
+}
+
+.view-all-projects {
+  display: flex;
+  justify-content: center;
+  margin-top: 42px;
+}
+
+/* ========================================
+   CONTACT CALL TO ACTION
+======================================== */
+
+.home-contact {
+  background: var(--brand-green);
+  border-top: 3px solid var(--brand-gold);
+  padding: 80px 0;
+  text-align: center;
+}
+
+.home-contact .eyebrow {
+  color: var(--brand-gold);
+  margin-bottom: 16px;
+}
+
+.home-contact h2 {
+  color: var(--brand-cream);
+  max-width: 800px;
+  margin: 0 auto 24px;
+}
+
+.home-contact p:not(.eyebrow) {
+  color: var(--brand-cream);
+  max-width: 700px;
+  margin: 0 auto 32px;
+  line-height: 1.8;
+}
+
+.home-contact .btn-primary {
+  border: 1px solid var(--brand-gold);
+}
+
+/* ========================================
+   DARK MODE
+======================================== */
+
+[data-theme="dark"] .home-highlights,
+[data-theme="dark"] .home-contact {
+  background: var(--bg-secondary);
+}
+
+[data-theme="dark"] .expertise-icon {
+  color: var(--brand-gold);
+}
+
+[data-theme="dark"] .featured-project-card {
+  border-top-color: var(--brand-gold);
+}
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1024px) {
+  .home-hero {
+    padding: 70px 0;
+  }
+
+  .hero-container {
+    gap: 40px;
+  }
+
+  .expertise-grid,
+  .featured-projects-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+  .home-hero {
+    padding: 50px 0;
+  }
+
+  .hero-container {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .hero-content {
+    text-align: center;
+    margin: 0 auto;
+  }
+
+  .hero-content .accent-line {
+    margin: 24px auto;
+  }
+
+  .hero-buttons,
+  .hero-socials {
+    justify-content: center;
+  }
+
+  .hero-image-container {
+    max-width: 300px;
+  }
+
+  .hero-description {
+    font-size: 1rem;
+  }
+
+  .expertise-grid,
+  .featured-projects-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .highlight-value {
+    font-size: 2.2rem;
+  }
+
+  .highlight-label {
+    font-size: 0.75rem;
+  }
+
+  .highlight-item {
+    padding: 12px 8px;
+  }
+
+  .home-highlights {
+    padding: 30px 0;
+  }
+
+  .home-contact {
+    padding: 50px 0;
+  }
+
+  .home-introduction p:not(.eyebrow) {
+    font-size: 1rem;
+  }
+}
+
+/* ========================================
+   SMALL MOBILE DEVICES
+======================================== */
+
+@media (max-width: 480px) {
+  .hero-content h1 {
+    font-size: 2.7rem;
+  }
+
+  .hero-buttons {
+    flex-direction: column;
+  }
+
+  .hero-buttons .btn {
+    width: 100%;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .highlight-item {
+    padding: 24px 12px;
+  }
+
+  .highlight-item:not(:last-child) {
+    border-right: none;
+    border-bottom: 1px solid rgba(201, 169, 110, 0.4);
+  }
+
+  .expertise-card,
+  .featured-project-card {
+    padding: 24px;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .expertise-card,
+  .featured-project-card,
+  .hero-socials a,
+  .home-text-link {
+    transition: none;
+  }
+
+  .expertise-card:hover,
+  .featured-project-card:hover,
+  .hero-socials a:hover {
+    transform: none;
+  }
+}
