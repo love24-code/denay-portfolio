@@ -1,0 +1,265 @@
+
+/* ========================================
+   DENAY STOKELY | NAVIGATION BAR
+======================================== */
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+  background: var(--nav-bg);
+  color: var(--nav-text);
+
+  border-bottom: 3px solid var(--brand-crimson);
+  box-shadow: var(--shadow);
+}
+
+/* Navigation Container */
+
+.navbar-container {
+  max-width: 1440px;
+  min-height: 85px;
+
+  margin: 0 auto;
+  padding: 16px 32px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* ========================================
+   Personal Branding
+======================================== */
+
+.navbar-brand {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  gap: 4px;
+
+  color: var(--brand-cream);
+  text-decoration: none;
+}
+
+.brand-initials {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -1px;
+
+  color: var(--brand-cream);
+  transition: color var(--transition);
+}
+
+.brand-name {
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  color: var(--brand-gold);
+}
+
+.navbar-brand:hover .brand-initials {
+  color: var(--brand-gold);
+}
+
+/* ========================================
+   Desktop Navigation Links
+======================================== */
+
+.navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.nav-link {
+  position: relative;
+
+  padding: 10px 0;
+
+  color: var(--brand-cream);
+  font-size: 0.85rem;
+  font-weight: 500;
+  white-space: nowrap;
+
+  transition: color var(--transition);
+}
+
+.nav-link:hover {
+  color: var(--brand-gold);
+}
+
+/* Animated Underline */
+
+.nav-link::after {
+  content: "";
+
+  position: absolute;
+  bottom: 3px;
+  left: 0;
+
+  width: 0;
+  height: 2px;
+
+  background: var(--brand-gold);
+  transition: width var(--transition);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Active Page */
+
+.nav-link.active {
+  color: var(--brand-gold);
+  font-weight: 600;
+}
+
+/* ========================================
+   Navigation Controls
+======================================== */
+
+.navbar-actions {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  gap: 16px;
+}
+
+/* Mobile Menu Button */
+
+.mobile-menu-toggle {
+  display: none;
+
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+
+  background: transparent;
+  color: var(--brand-cream);
+
+  border: 1px solid transparent;
+  border-radius: var(--radius-sm);
+
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.mobile-menu-toggle:hover {
+  color: var(--brand-gold);
+  border-color: var(--brand-gold);
+}
+
+/* Navigation Keyboard Accessibility */
+
+.navbar :focus-visible {
+  outline: 3px solid var(--brand-gold);
+  outline-offset: 4px;
+}
+
+/* ========================================
+   Tablet and Mobile Navigation
+======================================== */
+
+@media (max-width: 1200px) {
+
+  .navbar-container {
+    min-height: 75px;
+    padding: 16px 24px;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .navbar-links {
+    display: none;
+
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+
+    padding: 20px 24px;
+
+    background: var(--nav-bg);
+    border-bottom: 3px solid var(--brand-crimson);
+    box-shadow: var(--shadow);
+
+    max-height: calc(100dvh - 85px);
+    overflow-y: auto;
+  }
+
+  .navbar-links.open {
+    display: flex;
+  }
+
+  .nav-link {
+    display: block;
+
+    padding: 12px 16px;
+
+    font-size: 1rem;
+    border-radius: var(--radius-sm);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  .nav-link:hover {
+    background: rgba(245, 232, 208, 0.08);
+    color: var(--brand-gold);
+  }
+
+  .nav-link.active {
+    background: var(--brand-crimson);
+    color: var(--brand-cream);
+  }
+}
+
+/* ========================================
+   Small Mobile Screens
+======================================== */
+
+@media (max-width: 480px) {
+
+  .navbar-container {
+    min-height: 70px;
+    padding: 12px 16px;
+    gap: 12px;
+  }
+
+  .brand-initials {
+    font-size: 1.8rem;
+  }
+
+  .brand-name {
+    font-size: 0.55rem;
+    letter-spacing: 1.5px;
+  }
+
+  .navbar-actions {
+    gap: 8px;
+  }
+
+  .navbar-links {
+    padding: 16px;
+  }
+}
