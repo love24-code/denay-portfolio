@@ -556,3 +556,29 @@
     transform: none;
   }
 }
+
+/* ========================================
+   RESUME DOWNLOAD BUTTON
+======================================== */
+
+.btn-resume {
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  border: 1px solid var(--brand-gold);
+}
+
+.btn-resume:hover {
+  background: var(--brand-crimson);
+  color: #ffffff;
+  border-color: var(--brand-crimson);
+}
+
+[data-theme="dark"] .btn-resume {
+  background: var(--brand-cream);
+  color: var(--brand-green);
+}
+
+[data-theme="dark"] .btn-resume:hover {
+  background: var(--brand-gold);
+  color: var(--brand-green);
+}

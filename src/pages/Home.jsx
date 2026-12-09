@@ -17,6 +17,7 @@ import {
   Award,
   Trophy,
   UserRound,
+  Download,
 } from "lucide-react";
 
 const expertise = [
@@ -150,21 +151,24 @@ export default function Home() {
             </p>
 
             <div className="hero-buttons">
-              <Link
-                to="/projects"
-                className="btn btn-primary"
-              >
-                Explore My Work
-                <ArrowRight size={18} />
-              </Link>
+  <Link to="/projects" className="btn btn-primary">
+    Explore My Work
+    <ArrowRight size={18} />
+  </Link>
 
-              <Link
-                to="/contact"
-                className="btn btn-secondary"
-              >
-                Contact Me
-              </Link>
-            </div>
+  <a
+    href="/documents/Denay_Stokely_Resume.pdf"
+    download="Denay_Stokely_Resume.pdf"
+    className="btn btn-resume"
+  >
+    <Download size={18} aria-hidden="true" />
+    Download Resume
+  </a>
+
+  <Link to="/contact" className="btn btn-secondary">
+    Contact Me
+  </Link>
+</div>
 
             <div className="hero-socials">
   <a
