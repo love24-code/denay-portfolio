@@ -1,0 +1,423 @@
+
+/* ========================================
+   ABOUT PAGE
+======================================== */
+
+.about-page {
+  width: 100%;
+  overflow: hidden;
+}
+
+/* ========================================
+   HERO SECTION
+======================================== */
+
+.about-hero {
+  padding: 100px 0 80px;
+  background: var(--bg-primary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-hero h1 {
+  margin-top: 16px;
+  margin-bottom: 20px;
+}
+
+.about-hero h2 {
+  margin-top: 24px;
+  margin-bottom: 20px;
+  font-size: clamp(1.6rem, 3vw, 2.5rem);
+}
+
+.about-hero-description {
+  max-width: 800px;
+  font-size: 1.2rem;
+  line-height: 1.9;
+}
+
+/* ========================================
+   PERSONAL STORY
+======================================== */
+
+.about-story {
+  background: var(--bg-primary);
+}
+
+.about-story-content {
+  max-width: 950px;
+}
+
+.about-story-content p {
+  font-size: 1.08rem;
+  line-height: 1.9;
+  margin-bottom: 24px;
+}
+
+.about-story-content p:last-child {
+  margin-bottom: 0;
+}
+
+/* ========================================
+   ACADEMIC BACKGROUND
+======================================== */
+
+.about-academics {
+  background: var(--bg-secondary);
+}
+
+.academic-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 36px;
+  margin-bottom: 30px;
+}
+
+.academic-card {
+  padding: 30px;
+  border-top: 3px solid var(--accent-primary);
+}
+
+.academic-card h3 {
+  margin-bottom: 16px;
+}
+
+.academic-card p {
+  line-height: 1.8;
+}
+
+/* ========================================
+   SHARED ICON STYLING
+======================================== */
+
+.about-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 64px;
+  height: 64px;
+  margin-bottom: 24px;
+  border-radius: var(--radius-md);
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  border: 1px solid var(--brand-gold);
+}
+
+[data-theme="dark"] .about-icon {
+  background: var(--bg-secondary);
+  color: var(--brand-gold);
+}
+
+/* ========================================
+   TEXT LINKS
+======================================== */
+
+.about-text-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--accent-primary);
+  font-weight: 600;
+  margin-top: 20px;
+  transition: var(--transition);
+}
+
+.about-text-link:hover {
+  color: var(--accent-secondary);
+  gap: 15px;
+}
+
+/* ========================================
+   INTERNATIONAL EXPERIENCE
+======================================== */
+
+.about-international {
+  background: var(--bg-primary);
+}
+
+.international-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.international-content p:not(.eyebrow) {
+  margin-bottom: 20px;
+  font-size: 1.08rem;
+  line-height: 1.9;
+}
+
+.international-card {
+  padding: 36px;
+  border-top: 4px solid var(--accent-secondary);
+}
+
+.international-card .eyebrow {
+  font-size: 0.75rem;
+  margin-bottom: 12px;
+}
+
+.international-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.8rem;
+  margin-bottom: 12px;
+}
+
+.international-card h4 {
+  margin-bottom: 16px;
+}
+
+.international-card p:not(.eyebrow) {
+  margin-bottom: 6px;
+}
+
+.coursework-list {
+  list-style: none;
+  padding: 0;
+}
+
+.coursework-list li {
+  position: relative;
+  padding: 12px 0 12px 22px;
+  color: var(--text-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.coursework-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 21px;
+  width: 8px;
+  height: 8px;
+  background: var(--accent-secondary);
+  border-radius: 50%;
+}
+
+/* ========================================
+   PROFESSIONAL INTERESTS
+======================================== */
+
+.about-interests {
+  background: var(--bg-secondary);
+}
+
+.interests-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+.interest-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 12px 20px;
+  background: var(--bg-card);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: 30px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: var(--transition);
+}
+
+.interest-tag:hover {
+  border-color: var(--accent-secondary);
+  transform: translateY(-2px);
+}
+
+/* ========================================
+   PROFESSIONAL ASPIRATIONS
+======================================== */
+
+.about-goals {
+  background: var(--bg-primary);
+}
+
+.goals-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.goal-card {
+  padding: 30px;
+  border-top: 3px solid var(--accent-secondary);
+}
+
+.goal-card h3 {
+  margin-bottom: 16px;
+}
+
+.goal-card p {
+  line-height: 1.8;
+}
+
+/* ========================================
+   CORE VALUES
+======================================== */
+
+.about-values {
+  background: var(--bg-secondary);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  margin-top: 36px;
+}
+
+.value-card {
+  padding: 30px;
+}
+
+.value-card h3 {
+  margin-bottom: 16px;
+}
+
+.value-card p {
+  line-height: 1.8;
+}
+
+/* ========================================
+   CARD INTERACTIONS
+======================================== */
+
+.academic-card:hover,
+.goal-card:hover,
+.value-card:hover,
+.international-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--accent-secondary);
+}
+
+/* ========================================
+   CALL TO ACTION
+======================================== */
+
+.about-cta {
+  padding: 80px 0;
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  text-align: center;
+  border-top: 3px solid var(--brand-gold);
+}
+
+.about-cta .eyebrow {
+  color: var(--brand-gold);
+  margin-bottom: 16px;
+}
+
+.about-cta h2 {
+  color: var(--brand-cream);
+  margin-bottom: 20px;
+}
+
+.about-cta p:not(.eyebrow) {
+  max-width: 700px;
+  margin: 0 auto 30px;
+  color: var(--brand-cream);
+  line-height: 1.8;
+}
+
+.about-cta-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.about-cta .btn-secondary {
+  color: var(--brand-cream);
+  border-color: var(--brand-cream);
+}
+
+.about-cta .btn-secondary:hover {
+  background: var(--brand-cream);
+  color: var(--brand-green);
+}
+
+[data-theme="dark"] .about-cta {
+  background: var(--bg-secondary);
+}
+
+/* ========================================
+   RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1024px) {
+  .academic-grid,
+  .goals-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .international-grid {
+    gap: 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero {
+    padding: 60px 0 48px;
+  }
+
+  .about-hero-description {
+    font-size: 1.05rem;
+  }
+
+  .academic-grid,
+  .goals-grid,
+  .values-grid,
+  .international-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .academic-card,
+  .goal-card,
+  .value-card,
+  .international-card {
+    padding: 24px;
+  }
+
+  .about-cta {
+    padding: 60px 0;
+  }
+
+  .interest-tag {
+    padding: 10px 16px;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-cta-buttons {
+    flex-direction: column;
+  }
+
+  .about-cta-buttons .btn {
+    width: 100%;
+  }
+
+  .about-icon {
+    width: 54px;
+    height: 54px;
+  }
+}
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .academic-card:hover,
+  .goal-card:hover,
+  .value-card:hover,
+  .international-card:hover,
+  .interest-tag:hover {
+    transform: none;
+  }
+}
