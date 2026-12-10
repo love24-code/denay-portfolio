@@ -2,7 +2,7 @@ import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import About from "./pages/About";
-
+import Projects from "./pages/Projects";
 
 // Temporary page component
 function PlaceholderPage({ title, description }) {
@@ -84,18 +84,16 @@ export default function App() {
           />
 
           {/* About */}
-          <Route path="/about" element={<About />} />
+          <Route
+           path="/about" 
+           element={<About />}
+           />
 
           {/* Projects */}
-          <Route
+           <Route 
             path="/projects"
-            element={
-              <PlaceholderPage
-                title="Technical Projects"
-                description="Explore my work in software engineering, cybersecurity, artificial intelligence, and data analytics."
-              />
-            }
-          />
+            element={<Projects />}
+            />
 
           {/* Experience */}
           <Route

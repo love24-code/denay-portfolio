@@ -7,7 +7,6 @@ import {
   Globe,
   Code2,
   ShieldCheck,
-  Brain,
   FlaskConical,
   Users,
   Target,

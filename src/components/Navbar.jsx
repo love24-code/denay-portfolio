@@ -18,15 +18,21 @@ const navigationLinks = [
   { name: "Contact", path: "/contact" },
 ];
 
+// Reset navigation state when the route changes
 export default function Navbar() {
-  const [menuOpen, setMenuOpen] = useState(false);
-
   const location = useLocation();
 
-  // Close the mobile menu when navigating
-  useEffect(() => {
+  return <NavbarContent key={location.pathname} />;
+}
+
+// Navigation content and mobile menu state
+function NavbarContent() {
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  // Close the mobile menu
+  function closeMenu() {
     setMenuOpen(false);
-  }, [location.pathname]);
+  }
 
   // Close the mobile menu using Escape
   useEffect(() => {
@@ -52,6 +58,7 @@ export default function Navbar() {
           to="/"
           className="navbar-brand"
           aria-label="Denay Stokely homepage"
+          onClick={closeMenu}
         >
           <span className="brand-initials">DS.</span>
           <span className="brand-name">Denay Stokely</span>
@@ -68,7 +75,7 @@ export default function Navbar() {
               key={link.path}
               to={link.path}
               end={link.path === "/"}
-              onClick={() => setMenuOpen(false)}
+              onClick={closeMenu}
               className={({ isActive }) =>
                 `nav-link ${isActive ? "active" : ""}`
               }
@@ -87,7 +94,9 @@ export default function Navbar() {
           <button
             type="button"
             className="mobile-menu-toggle"
-            onClick={() => setMenuOpen((previous) => !previous)}
+            onClick={() =>
+              setMenuOpen((previous) => !previous)
+            }
             aria-label={
               menuOpen
                 ? "Close navigation menu"
@@ -108,4 +117,3 @@ export default function Navbar() {
     </header>
   );
 }
-

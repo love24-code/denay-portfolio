@@ -582,3 +582,65 @@
   background: var(--brand-gold);
   color: var(--brand-green);
 }
+
+/* ========================================
+   DYNAMIC FEATURED PROJECTS
+======================================== */
+
+.featured-project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  min-width: 0;
+  height: 100%;
+}
+
+.featured-project-card h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1.35rem;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+}
+
+.featured-project-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.featured-project-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--accent-secondary);
+}
+
+.featured-project-date:empty {
+  display: none;
+}
+
+.featured-project-description {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+.featured-project-card .technology-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 8px 0;
+}
+
+.featured-project-card .home-text-link {
+  margin-top: auto;
+  padding-top: 12px;
+}
+
+.featured-project-card:hover {
+  border-color: var(--accent-secondary);
+}
+
+@media (max-width: 768px) {
+  .featured-project-card h3 {
+    font-size: 1.2rem;
+  }
+}

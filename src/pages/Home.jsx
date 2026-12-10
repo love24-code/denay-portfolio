@@ -1,7 +1,7 @@
 import "../styles/home.css";
 import { Link } from "react-router-dom";
 import "../styles/home.css";
-
+import { projects } from "../data/projects";
 import {
   ArrowRight,
   GitBranch,
@@ -77,44 +77,14 @@ const highlights = [
   },
 ];
 
-const featuredProjects = [
-  {
-    category: "Machine Learning | Motorsports Analytics",
-    title: "Formula 1 World Championship Prediction",
-    description:
-      "A machine learning project predicting eventual Formula 1 World Drivers' Champions using historical race data and season checkpoints.",
-    technologies: [
-      "Python",
-      "Pandas",
-      "Scikit-learn",
-      "Machine Learning",
-    ],
-  },
-  {
-    category: "Software Engineering | AI | Cybersecurity",
-    title: "BusinessPulse",
-    description:
-      "An AI-powered business health dashboard designed to help small businesses understand financial performance, customer sentiment, and growth opportunities.",
-    technologies: [
-      "React",
-      "Vite",
-      "JavaScript",
-      "Recharts",
-    ],
-  },
-  {
-    category: "Sports Analytics | Predictive Modeling",
-    title: "NBA Shot Outcome Prediction",
-    description:
-      "A data analytics and predictive modeling project exploring basketball shot outcomes through statistical and machine learning techniques.",
-    technologies: [
-      "Python",
-      "R",
-      "Data Analytics",
-      "Statistics",
-    ],
-  },
-];
+const featuredProjects = projects
+  .filter((project) => project.featured)
+  .sort(
+    (a, b) =>
+      Number(b.startYear ?? b.year ?? 0) -
+      Number(a.startYear ?? a.year ?? 0)
+  )
+  .slice(0, 3);
 
 export default function Home() {
   return (
@@ -339,39 +309,71 @@ export default function Home() {
 
           <div className="featured-projects-grid">
 
-            {featuredProjects.map((project) => (
-              <article
-                className="card featured-project-card"
-                key={project.title}
-              >
-                <p className="project-category">
-                  {project.category}
-                </p>
+            
+{featuredProjects.map((project) => (
+  <article
+    className="card featured-project-card"
+    key={project.id}
+  >
 
-                <h3>{project.title}</h3>
+    <p className="eyebrow">
+      {project.categories[0]}
+    </p>
 
-                <p>{project.description}</p>
+    <h3>{project.title}</h3>
 
-                <div className="technology-tags">
-                  {project.technologies.map((technology) => (
-                    <span
-                      className="technology-tag"
-                      key={technology}
-                    >
-                      {technology}
-                    </span>
-                  ))}
-                </div>
+    <p className="featured-project-subtitle">
+      {project.subtitle}
+    </p>
 
-                <Link
-                  to="/projects"
-                  className="home-text-link"
-                >
-                  Explore projects
-                  <ArrowRight size={17} />
-                </Link>
-              </article>
-            ))}
+    <p className="featured-project-date">
+      {project.startYear ?? project.year ?? ""}
+      {project.endYear &&
+        project.endYear !==
+          (project.startYear ?? project.year) &&
+        ` – ${project.endYear}`}
+      {!project.endYear &&
+        (project.startYear ?? project.year) &&
+        ["Ongoing", "In Development"].includes(
+          project.status
+        ) &&
+        " – Present"}
+    </p>
+
+    <p className="featured-project-description">
+      {project.description}
+    </p>
+
+    <div className="technology-tags">
+
+      {project.technologies
+        .slice(0, 5)
+        .map((technology) => (
+          <span
+            className="technology-tag"
+            key={technology}
+          >
+            {technology}
+          </span>
+        ))}
+
+    </div>
+
+    <Link
+      to="/projects"
+      className="home-text-link"
+      aria-label={`Explore ${project.title} on the Projects page`}
+    >
+      Explore Project
+      <ArrowRight
+        size={17}
+        aria-hidden="true"
+      />
+    </Link>
+
+  </article>
+))}
+
 
           </div>
 
