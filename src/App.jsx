@@ -5,6 +5,7 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
 import Research from "./pages/Research";
+import Certifications from "./pages/Certifications";
 
 // Temporary page component
 function PlaceholderPage({ title, description }) {
@@ -86,38 +87,33 @@ export default function App() {
           />
 
           {/* About */}
-          <Route
-           path="/about" 
-           element={<About />}
+           <Route
+            path="/about" 
+            element={<About />}
            />
 
           {/* Projects */}
            <Route 
             path="/projects"
             element={<Projects />}
-            />
+          />
 
           {/* Experience */}
           <Route
-          path="/experience"
-          element={<Experience />}
-/>
+            path="/experience"
+            element={<Experience />}
+          />
 
           {/* Research */}
           <Route 
-          path="/research" 
-          element={<Research />} 
+            path="/research" 
+            element={<Research />} 
           />
 
           {/* Certifications */}
           <Route
             path="/certifications"
-            element={
-              <PlaceholderPage
-                title="Certifications"
-                description="Professional credentials, technical training, and continuous learning."
-              />
-            }
+            element={<Certifications />}
           />
 
           {/* Leadership */}
