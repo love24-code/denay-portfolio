@@ -3,6 +3,7 @@ import Navbar from "./components/Navbar";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
+import Experience from "./pages/Experience";
 
 // Temporary page component
 function PlaceholderPage({ title, description }) {
@@ -97,14 +98,9 @@ export default function App() {
 
           {/* Experience */}
           <Route
-            path="/experience"
-            element={
-              <PlaceholderPage
-                title="Professional Experience"
-                description="Discover my professional roles, technical responsibilities, and career development."
-              />
-            }
-          />
+  path="/experience"
+  element={<Experience />}
+/>
 
           {/* Research */}
           <Route
