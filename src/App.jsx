@@ -4,6 +4,7 @@ import Home from "./pages/Home";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
+import Research from "./pages/Research";
 
 // Temporary page component
 function PlaceholderPage({ title, description }) {
@@ -98,19 +99,14 @@ export default function App() {
 
           {/* Experience */}
           <Route
-  path="/experience"
-  element={<Experience />}
+          path="/experience"
+          element={<Experience />}
 />
 
           {/* Research */}
-          <Route
-            path="/research"
-            element={
-              <PlaceholderPage
-                title="Research & Innovation"
-                description="Exploring interdisciplinary research, emerging technologies, and real-world challenges."
-              />
-            }
+          <Route 
+          path="/research" 
+          element={<Research />} 
           />
 
           {/* Certifications */}
