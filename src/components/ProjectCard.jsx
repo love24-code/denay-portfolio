@@ -299,21 +299,7 @@ const buttonId = `project-button-${project.id}`;
     <ChevronDown size={18} aria-hidden="true" />
   )}
 </button>
-        <button
-          type="button"
-          className="project-details-button"
-          onClick={() => setExpanded((previous) => !previous)}
-          aria-expanded={expanded}
-          aria-controls={detailsId}
-        >
-          {expanded ? "Show Less" : "View Project Details"}
-
-          {expanded ? (
-            <ChevronUp size={18} aria-hidden="true" />
-          ) : (
-            <ChevronDown size={18} aria-hidden="true" />
-          )}
-        </button>
+    
 
         {/* External Project Links */}
 
