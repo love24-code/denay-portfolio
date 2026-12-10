@@ -1,0 +1,1601 @@
+/* ========================================
+   LEADERSHIP PAGE
+======================================== */
+
+.leadership-page {
+  background: var(--bg-primary);
+  min-height: 100vh;
+}
+
+.leadership-page section[id] {
+  scroll-margin-top: 100px;
+}
+
+
+/* ========================================
+   LEADERSHIP HERO
+======================================== */
+
+.leadership-page .leadership-hero {
+  background: linear-gradient(
+    135deg,
+    var(--bg-primary),
+    var(--bg-secondary)
+  );
+  padding: 100px 0 80px;
+}
+
+.leadership-page .leadership-hero h1 {
+  max-width: 1000px;
+  margin-top: 14px;
+}
+
+.leadership-page .leadership-hero-subtitle {
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  max-width: 850px;
+  margin: 24px 0;
+}
+
+.leadership-page .leadership-hero-description {
+  max-width: 850px;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  margin-bottom: 18px;
+}
+
+.leadership-page .leadership-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.leadership-page .btn-resume {
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  border: 1px solid var(--brand-gold);
+}
+
+.leadership-page .btn-resume:hover {
+  background: var(--brand-crimson);
+  color: white;
+}
+
+
+/* ========================================
+   LEADERSHIP STATISTICS
+======================================== */
+
+.leadership-page .leadership-statistics {
+  background: var(--brand-green);
+  padding: 36px 0;
+}
+
+.leadership-page .leadership-stats-grid,
+.leadership-page .leadership-competency-stats-grid,
+.leadership-page .community-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.leadership-page .leadership-stat-card,
+.leadership-page .leadership-competency-stat,
+.leadership-page .community-stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  padding: 26px 16px;
+  background: var(--brand-green);
+  border: 1px solid rgba(201, 169, 110, 0.45);
+  border-radius: var(--radius-md);
+  color: var(--brand-cream);
+}
+
+.leadership-page .leadership-stat-card svg,
+.leadership-page .leadership-competency-stat svg,
+.leadership-page .community-stat-card svg {
+  color: var(--brand-gold);
+}
+
+.leadership-page .leadership-stat-value,
+.leadership-page .leadership-competency-stat-value,
+.leadership-page .community-stat-value {
+  font-size: 2.4rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--brand-cream);
+}
+
+.leadership-page .leadership-stat-label,
+.leadership-page .leadership-competency-stat-label,
+.leadership-page .community-stat-label {
+  color: var(--brand-cream);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+
+/* ========================================
+   LEADERSHIP COLLECTION
+======================================== */
+
+.leadership-page .leadership-collection {
+  background: var(--bg-primary);
+}
+
+.leadership-page .leadership-collection-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin: 24px 0;
+}
+
+.leadership-page .leadership-collection-summary span {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.leadership-page .leadership-collection-summary strong {
+  color: var(--accent-primary);
+  font-size: 1.1rem;
+}
+
+
+/* ========================================
+   SEARCH AND FILTERS
+======================================== */
+
+.leadership-page .leadership-filter-container {
+  margin: 30px 0 20px;
+  padding: 28px;
+}
+
+.leadership-page .leadership-filter-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.leadership-page .leadership-filter-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.leadership-page .leadership-filter-heading svg {
+  color: var(--accent-primary);
+}
+
+.leadership-page .leadership-reset-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+.leadership-page .leadership-reset-button:hover {
+  background: var(--bg-secondary);
+}
+
+.leadership-page .leadership-search-group {
+  margin-bottom: 22px;
+}
+
+.leadership-page .leadership-search-group label,
+.leadership-page .leadership-filter-group label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.leadership-page .leadership-search-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 0 14px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.leadership-page .leadership-search-input svg {
+  color: var(--accent-secondary);
+  flex-shrink: 0;
+}
+
+.leadership-page .leadership-search-input input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  background: transparent;
+  border: none;
+  font: inherit;
+  color: var(--text-primary);
+}
+
+.leadership-page .leadership-search-input input:focus {
+  outline: none;
+}
+
+.leadership-page .leadership-search-input:focus-within {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 2px;
+}
+
+.leadership-page .leadership-search-input input::placeholder {
+  color: var(--text-secondary);
+  opacity: 1;
+}
+
+.leadership-page .leadership-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.leadership-page .leadership-filter-group {
+  min-width: 0;
+}
+
+.leadership-page .leadership-filter-group select {
+  width: 100%;
+  padding: 12px 14px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--text-primary);
+  font: inherit;
+  cursor: pointer;
+}
+
+.leadership-page .leadership-featured-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 24px;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+
+.leadership-page .leadership-featured-filter input {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  accent-color: var(--accent-primary);
+}
+
+.leadership-page .leadership-featured-filter svg {
+  color: var(--accent-secondary);
+  flex-shrink: 0;
+}
+
+.leadership-page .leadership-results-count {
+  font-size: 0.9rem;
+  font-weight: 500;
+  margin: 20px 0;
+}
+
+
+/* ========================================
+   LEADERSHIP CARD GRID
+======================================== */
+
+.leadership-page .leadership-card-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 26px;
+}
+
+.leadership-page .leadership-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+  min-width: 0;
+  padding: 28px;
+  overflow-wrap: anywhere;
+  border-top: 5px solid var(--brand-green);
+}
+
+.leadership-page .featured-leadership {
+  border-right-color: var(--brand-gold);
+  border-bottom-color: var(--brand-gold);
+  border-left-color: var(--brand-gold);
+}
+
+.leadership-page .leadership-brand-delta {
+  border-top-color: var(--brand-crimson);
+}
+
+.leadership-page .leadership-brand-nsbe {
+  border-top-color: var(--brand-gold);
+}
+
+.leadership-page .leadership-card-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+}
+
+.leadership-page .leadership-card-icon {
+  width: 64px;
+  height: 64px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--brand-green);
+  color: var(--brand-gold);
+  border-radius: var(--radius-md);
+}
+
+.leadership-page .leadership-brand-delta .leadership-card-icon {
+  background: var(--brand-crimson);
+  color: var(--brand-cream);
+}
+
+.leadership-page .leadership-header-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.leadership-page .leadership-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 10px;
+}
+
+.leadership-page .leadership-category {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--accent-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.leadership-page .leadership-featured {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 4px 9px;
+  background: var(--bg-secondary);
+  color: var(--accent-secondary);
+  border-radius: var(--radius-sm);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.leadership-page .leadership-card-title {
+  font-size: 1.35rem;
+  line-height: 1.4;
+  margin-bottom: 10px;
+}
+
+.leadership-page .leadership-institution,
+.leadership-page .leadership-organization-date,
+.leadership-page .leadership-position-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.leadership-page .leadership-institution svg,
+.leadership-page .leadership-organization-date svg,
+.leadership-page .leadership-position-date svg {
+  color: var(--accent-secondary);
+  flex-shrink: 0;
+}
+
+
+/* ========================================
+   LEADERSHIP POSITIONS
+======================================== */
+
+.leadership-page .leadership-section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.leadership-page .leadership-section-heading h4,
+.leadership-page .leadership-competencies h4,
+.leadership-page .leadership-focus-areas h4,
+.leadership-page .leadership-detail-section h4,
+.leadership-page .leadership-responsibilities > h4,
+.leadership-page .leadership-additional-competencies h4,
+.leadership-page .leadership-impact-areas h4 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-size: 1rem;
+}
+
+.leadership-page .leadership-section-heading h4 svg,
+.leadership-page .leadership-competencies h4 svg,
+.leadership-page .leadership-focus-areas h4 svg,
+.leadership-page .leadership-detail-section h4 svg,
+.leadership-page .leadership-responsibilities > h4 svg,
+.leadership-page .leadership-additional-competencies h4 svg,
+.leadership-page .leadership-impact-areas h4 svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.leadership-page .leadership-position-count {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+}
+
+.leadership-page .leadership-position-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.leadership-page .leadership-position {
+  padding: 16px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.leadership-page .leadership-position-main {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.leadership-page .leadership-position-title {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.leadership-page .leadership-position-title svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.leadership-page .leadership-position-title h4 {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.leadership-page .leadership-executive-label {
+  display: block;
+  margin-top: 5px;
+  font-size: 0.75rem;
+  color: var(--text-secondary);
+}
+
+.leadership-page .leadership-position-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 9px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+.leadership-page .leadership-status-current {
+  background: #dceee2;
+  color: #235b36;
+}
+
+.leadership-page .leadership-status-previous,
+.leadership-page .leadership-status-completed,
+.leadership-page .leadership-status-other {
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.leadership-page .leadership-position-date {
+  margin-top: 12px;
+}
+
+.leadership-page .leadership-card-description {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+
+/* ========================================
+   LEADERSHIP TAGS
+======================================== */
+
+.leadership-page .leadership-tags,
+.leadership-page .leadership-competency-group-tags,
+.leadership-page .leadership-consolidated-tags,
+.leadership-page .leadership-practice-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.leadership-page .leadership-competency-tag,
+.leadership-page .leadership-focus-tag,
+.leadership-page .leadership-impact-tag,
+.leadership-page .leadership-more-tag {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 6px 11px;
+  border-radius: var(--radius-sm);
+  font-size: 0.78rem;
+  line-height: 1.5;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.leadership-page .leadership-competency-tag {
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+}
+
+.leadership-page .leadership-focus-tag {
+  background: var(--bg-secondary);
+  color: var(--accent-secondary);
+  border: 1px solid var(--border-color);
+}
+
+.leadership-page .leadership-impact-tag {
+  background: var(--bg-primary);
+  color: var(--accent-primary);
+  border: 1px solid var(--border-color);
+}
+
+.leadership-page .leadership-more-tag {
+  color: var(--accent-secondary);
+  font-weight: 600;
+}
+
+
+/* ========================================
+   EXPANDABLE LEADERSHIP DETAILS
+======================================== */
+
+.leadership-page .leadership-expanded-details {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--border-color);
+}
+
+.leadership-page .leadership-expanded-details[hidden] {
+  display: none;
+}
+
+.leadership-page .leadership-responsibility-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.leadership-page .leadership-position-responsibilities {
+  background: var(--bg-primary);
+  padding: 18px;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+}
+
+.leadership-page .leadership-detail-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  list-style: none;
+  margin-top: 14px;
+}
+
+.leadership-page .leadership-detail-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.leadership-page .leadership-detail-list li svg {
+  flex-shrink: 0;
+  margin-top: 4px;
+  color: #347a4b;
+}
+
+.leadership-page .leadership-contributions {
+  padding: 20px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+.leadership-page .leadership-details-button {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 16px;
+  border: 1px solid var(--text-primary);
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--text-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: var(--transition);
+}
+
+.leadership-page .leadership-details-button:hover,
+.leadership-page .leadership-details-button.expanded {
+  background: var(--brand-green);
+  border-color: var(--brand-green);
+  color: var(--brand-cream);
+}
+
+.leadership-page .leadership-brand-delta
+.leadership-details-button.expanded {
+  background: var(--brand-crimson);
+  border-color: var(--brand-crimson);
+  color: white;
+}
+
+.leadership-page .leadership-organization-link {
+  padding-top: 14px;
+  border-top: 1px solid var(--border-color);
+}
+
+.leadership-page .leadership-website-link,
+.leadership-page .leadership-text-link {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  color: var(--accent-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.leadership-page .leadership-website-link:hover,
+.leadership-page .leadership-text-link:hover {
+  color: var(--accent-secondary);
+}
+
+
+/* ========================================
+   EMPTY SEARCH STATE
+======================================== */
+
+.leadership-page .leadership-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 60px 24px;
+  text-align: center;
+}
+
+.leadership-page .leadership-empty-state > svg {
+  color: var(--accent-secondary);
+}
+
+.leadership-page .leadership-empty-state p {
+  max-width: 500px;
+}
+
+
+/* ========================================
+   LEADERSHIP COMPETENCIES SECTION
+======================================== */
+
+.leadership-page .leadership-competencies-section {
+  background: var(--bg-secondary);
+}
+
+.leadership-page .leadership-competency-stats-grid {
+  margin: 32px 0 48px;
+}
+
+.leadership-page .leadership-competency-groups-heading,
+.leadership-page .leadership-impact-heading,
+.leadership-page .leadership-values-heading,
+.leadership-page .community-engagement-heading {
+  margin: 40px 0 24px;
+}
+
+.leadership-page .leadership-competency-groups-heading h3,
+.leadership-page .leadership-impact-heading h3,
+.leadership-page .leadership-values-heading h3,
+.leadership-page .community-engagement-heading h3 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.leadership-page .leadership-impact-heading .eyebrow {
+  margin-bottom: 12px;
+}
+
+.leadership-page .leadership-competency-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.leadership-page .leadership-competency-group-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+  padding: 26px;
+}
+
+.leadership-page .leadership-competency-group-header,
+.leadership-page .community-engagement-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.leadership-page .leadership-competency-group-header > div:last-child,
+.leadership-page .community-engagement-header > div:last-child {
+  min-width: 0;
+}
+
+.leadership-page .leadership-competency-group-icon,
+.leadership-page .leadership-impact-theme-icon,
+.leadership-page .leadership-value-icon,
+.leadership-page .community-engagement-icon {
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--brand-green);
+  color: var(--brand-gold);
+  border-radius: var(--radius-md);
+}
+
+.leadership-page .leadership-competency-group-count,
+.leadership-page .community-engagement-count {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--accent-secondary);
+  margin-bottom: 7px;
+}
+
+.leadership-page .leadership-competency-group-header h3,
+.leadership-page .community-engagement-header h3 {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.leadership-page .leadership-competency-group-description,
+.leadership-page .community-engagement-description {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.leadership-page .leadership-competency-group-tags {
+  margin-top: 0;
+}
+
+.leadership-page .leadership-competency-organizations,
+.leadership-page .leadership-impact-theme-organizations,
+.leadership-page .community-engagement-organizations {
+  border-top: 1px solid var(--border-color);
+  padding-top: 18px;
+  margin-top: auto;
+}
+
+.leadership-page .leadership-competency-organizations h4,
+.leadership-page .leadership-impact-theme-organizations h4,
+.leadership-page .community-engagement-organizations h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  margin-bottom: 14px;
+}
+
+.leadership-page .leadership-competency-organizations h4 svg,
+.leadership-page .community-engagement-organizations h4 svg {
+  color: var(--accent-primary);
+  flex-shrink: 0;
+}
+
+.leadership-page .leadership-competency-organizations ul,
+.leadership-page .leadership-impact-theme-organizations ul,
+.leadership-page .community-engagement-organizations ul {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  list-style: none;
+}
+
+.leadership-page .leadership-competency-organizations li,
+.leadership-page .leadership-impact-theme-organizations li,
+.leadership-page .community-engagement-organizations li {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+
+.leadership-page .leadership-competency-organizations li svg,
+.leadership-page .leadership-impact-theme-organizations li svg,
+.leadership-page .community-engagement-organizations li svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+  color: #347a4b;
+}
+
+
+/* ========================================
+   CONSOLIDATED COMPETENCIES & FOCUS
+======================================== */
+
+.leadership-page .leadership-uncategorized-card,
+.leadership-page .leadership-consolidated-focus-card,
+.leadership-page .leadership-consolidated-impact-card,
+.leadership-page .leadership-distribution-card {
+  margin-top: 28px;
+  padding: 30px;
+}
+
+.leadership-page .leadership-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.leadership-page .leadership-panel-heading > svg {
+  flex-shrink: 0;
+  color: var(--accent-primary);
+}
+
+.leadership-page .leadership-panel-heading h3 {
+  margin-bottom: 8px;
+}
+
+.leadership-page .leadership-panel-heading p {
+  font-size: 0.9rem;
+}
+
+
+/* ========================================
+   LEADERSHIP POSITION DISTRIBUTION
+======================================== */
+
+.leadership-page .leadership-distribution-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.leadership-page .leadership-distribution-label {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+.leadership-page .leadership-distribution-label strong {
+  color: var(--accent-secondary);
+  font-size: 0.85rem;
+}
+
+.leadership-page .leadership-distribution-track {
+  height: 13px;
+  background: var(--bg-secondary);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.leadership-page .leadership-distribution-fill {
+  height: 100%;
+  background: #397660;
+  border-radius: 20px;
+  transition: width 0.4s ease;
+}
+
+.leadership-page .leadership-distribution-delta {
+  background: var(--brand-crimson);
+}
+
+.leadership-page .leadership-distribution-total {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-top: 1px solid var(--border-color);
+  padding-top: 20px;
+  margin-top: 24px;
+  font-weight: 600;
+}
+
+.leadership-page .leadership-distribution-total strong {
+  color: var(--accent-primary);
+  font-size: 1.8rem;
+}
+
+
+/* ========================================
+   ORGANIZATIONAL IMPACT
+======================================== */
+
+.leadership-page .leadership-impact-themes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.leadership-page .leadership-impact-theme-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.leadership-page .leadership-impact-theme-card h3 {
+  font-size: 1.2rem;
+}
+
+.leadership-page .leadership-impact-theme-card p {
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.leadership-page .leadership-impact-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  margin-top: 24px;
+  padding: 16px;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.leadership-page .leadership-impact-note svg {
+  flex-shrink: 0;
+  color: var(--accent-secondary);
+}
+
+.leadership-page .leadership-impact-note p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   PROFESSIONAL APPLICATION
+======================================== */
+
+.leadership-page .leadership-professional-application,
+.leadership-page .leadership-future-development {
+  display: flex;
+  align-items: flex-start;
+  gap: 26px;
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  padding: 36px;
+  margin-top: 36px;
+  border: 1px solid var(--brand-gold);
+  border-radius: var(--radius-lg);
+}
+
+.leadership-page .leadership-application-icon,
+.leadership-page .leadership-future-icon {
+  flex-shrink: 0;
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--brand-gold);
+  border-radius: var(--radius-md);
+  color: var(--brand-gold);
+}
+
+.leadership-page .leadership-application-content,
+.leadership-page .leadership-future-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.leadership-page .leadership-application-content .eyebrow,
+.leadership-page .leadership-future-content .eyebrow {
+  color: var(--brand-gold);
+  margin-bottom: 12px;
+}
+
+.leadership-page .leadership-application-content h3,
+.leadership-page .leadership-future-content h3 {
+  color: var(--brand-cream);
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+}
+
+.leadership-page .leadership-application-content p,
+.leadership-page .leadership-future-content p {
+  color: var(--brand-cream);
+  line-height: 1.8;
+  margin-bottom: 16px;
+}
+
+.leadership-page .leadership-application-actions,
+.leadership-page .leadership-future-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+
+/* ========================================
+   LEADERSHIP PHILOSOPHY
+======================================== */
+
+.leadership-page .leadership-philosophy-section {
+  background: var(--bg-primary);
+}
+
+.leadership-page .leadership-philosophy-statement {
+  position: relative;
+  background: var(--brand-green);
+  border: 1px solid var(--brand-gold);
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  margin: 32px 0 44px;
+}
+
+.leadership-page .leadership-philosophy-statement > svg {
+  color: var(--brand-gold);
+  margin-bottom: 20px;
+}
+
+.leadership-page .leadership-philosophy-statement blockquote {
+  color: var(--brand-cream);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.4rem, 3vw, 2rem);
+  font-style: italic;
+  line-height: 1.65;
+  max-width: 950px;
+}
+
+.leadership-page .leadership-statement-author {
+  color: var(--brand-gold);
+  font-weight: 600;
+  margin-top: 24px;
+}
+
+.leadership-page .leadership-statement-caption {
+  display: block;
+  color: var(--brand-cream);
+  font-size: 0.85rem;
+  margin-top: 5px;
+}
+
+.leadership-page .leadership-values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.leadership-page .leadership-value-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-width: 0;
+}
+
+.leadership-page .leadership-value-card h3 {
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.leadership-page .leadership-value-card p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+
+/* ========================================
+   LEADERSHIP IN PRACTICE
+======================================== */
+
+.leadership-page .leadership-practice-card {
+  margin-top: 32px;
+  padding: 32px;
+  border-left: 5px solid var(--brand-crimson);
+}
+
+.leadership-page .leadership-practice-header,
+.leadership-page .leadership-mentorship-header {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.leadership-page .leadership-practice-icon,
+.leadership-page .leadership-mentorship-icon {
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--brand-crimson);
+  color: var(--brand-cream);
+  border-radius: var(--radius-md);
+}
+
+.leadership-page .leadership-practice-header .eyebrow,
+.leadership-page .leadership-mentorship-header .eyebrow {
+  margin-bottom: 8px;
+}
+
+.leadership-page .leadership-practice-header h3,
+.leadership-page .leadership-mentorship-header h3 {
+  font-size: 1.5rem;
+}
+
+.leadership-page .leadership-practice-card > p,
+.leadership-page .leadership-mentorship-card > p {
+  font-size: 0.98rem;
+  line-height: 1.85;
+  margin-bottom: 18px;
+}
+
+
+/* ========================================
+   COMMUNITY ENGAGEMENT
+======================================== */
+
+.leadership-page .community-engagement-section {
+  background: var(--bg-secondary);
+}
+
+.leadership-page .community-stats-grid {
+  margin: 32px 0 44px;
+}
+
+.leadership-page .community-engagement-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.leadership-page .community-engagement-card {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+  padding: 26px;
+}
+
+
+/* ========================================
+   MENTORSHIP & STUDENT DEVELOPMENT
+======================================== */
+
+.leadership-page .leadership-mentorship-card {
+  margin-top: 32px;
+  padding: 32px;
+}
+
+.leadership-page .leadership-mentorship-icon {
+  background: var(--brand-green);
+  color: var(--brand-gold);
+}
+
+.leadership-page .leadership-mentorship-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+  margin: 28px 0;
+}
+
+.leadership-page .leadership-mentorship-item {
+  padding: 22px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+}
+
+.leadership-page .leadership-mentorship-item svg {
+  color: var(--accent-primary);
+  margin-bottom: 14px;
+}
+
+.leadership-page .leadership-mentorship-item h4 {
+  margin-bottom: 10px;
+}
+
+.leadership-page .leadership-mentorship-item p {
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   PROFESSIONAL CONNECTIONS
+======================================== */
+
+.leadership-page .leadership-connections {
+  background: var(--bg-primary);
+}
+
+.leadership-page .leadership-connections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.leadership-page .leadership-connection-card {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.leadership-page .leadership-connection-card > svg {
+  color: var(--accent-primary);
+}
+
+.leadership-page .leadership-connection-card p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.leadership-page .leadership-connection-card
+.leadership-text-link {
+  margin-top: auto;
+}
+
+
+/* ========================================
+   LEADERSHIP CALL TO ACTION
+======================================== */
+
+.leadership-page .leadership-cta {
+  background: var(--brand-green);
+  text-align: center;
+}
+
+.leadership-page .leadership-cta-content {
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.leadership-page .leadership-cta-content > svg {
+  color: var(--brand-gold);
+  margin-bottom: 20px;
+}
+
+.leadership-page .leadership-cta-content .eyebrow {
+  color: var(--brand-gold);
+  margin-bottom: 16px;
+}
+
+.leadership-page .leadership-cta-content h2 {
+  color: var(--brand-cream);
+  margin-bottom: 22px;
+}
+
+.leadership-page .leadership-cta-content p {
+  color: var(--brand-cream);
+  line-height: 1.8;
+}
+
+.leadership-page .leadership-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 30px;
+}
+
+
+/* ========================================
+   BUTTONS ON DARK BACKGROUNDS
+======================================== */
+
+.leadership-page .leadership-professional-application .btn-secondary,
+.leadership-page .leadership-future-development .btn-secondary,
+.leadership-page .leadership-cta .btn-secondary {
+  color: var(--brand-cream);
+  border-color: var(--brand-gold);
+  background: transparent;
+}
+
+.leadership-page .leadership-professional-application .btn-secondary:hover,
+.leadership-page .leadership-future-development .btn-secondary:hover,
+.leadership-page .leadership-cta .btn-secondary:hover {
+  background: var(--brand-cream);
+  color: var(--brand-green);
+}
+
+
+/* ========================================
+   DARK MODE
+======================================== */
+
+[data-theme="dark"] .leadership-page .leadership-statistics,
+[data-theme="dark"] .leadership-page .leadership-professional-application,
+[data-theme="dark"] .leadership-page .leadership-future-development,
+[data-theme="dark"] .leadership-page .leadership-philosophy-statement,
+[data-theme="dark"] .leadership-page .leadership-cta {
+  background: #0a1c17;
+}
+
+[data-theme="dark"] .leadership-page .leadership-stat-card,
+[data-theme="dark"] .leadership-page .leadership-competency-stat,
+[data-theme="dark"] .leadership-page .community-stat-card {
+  background: #102a23;
+  color: var(--brand-cream);
+}
+
+[data-theme="dark"] .leadership-page .leadership-card {
+  border-top-color: var(--brand-gold);
+}
+
+[data-theme="dark"] .leadership-page .leadership-brand-delta {
+  border-top-color: #f08080;
+}
+
+[data-theme="dark"] .leadership-page .leadership-status-current {
+  background: #214b35;
+  color: #b9ebc8;
+}
+
+[data-theme="dark"] .leadership-page .leadership-detail-list li svg,
+[data-theme="dark"] .leadership-page .leadership-competency-organizations li svg,
+[data-theme="dark"] .leadership-page .leadership-impact-theme-organizations li svg,
+[data-theme="dark"] .leadership-page .community-engagement-organizations li svg {
+  color: #9bd4ac;
+}
+
+[data-theme="dark"] .leadership-page .leadership-details-button:hover,
+[data-theme="dark"] .leadership-page .leadership-details-button.expanded {
+  background: var(--brand-cream);
+  color: var(--brand-green);
+  border-color: var(--brand-cream);
+}
+
+[data-theme="dark"] .leadership-page .leadership-brand-delta
+.leadership-details-button.expanded {
+  background: var(--brand-crimson);
+  color: white;
+  border-color: #f08080;
+}
+
+[data-theme="dark"] .leadership-page .leadership-distribution-fill {
+  background: #83bfa4;
+}
+
+[data-theme="dark"] .leadership-page .leadership-distribution-delta {
+  background: #f08080;
+}
+
+
+/* ========================================
+   ACCESSIBILITY
+======================================== */
+
+.leadership-page button:focus-visible,
+.leadership-page a:focus-visible,
+.leadership-page select:focus-visible,
+.leadership-page input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--accent-secondary);
+  outline-offset: 4px;
+}
+
+.leadership-page .leadership-professional-application a:focus-visible,
+.leadership-page .leadership-future-development a:focus-visible,
+.leadership-page .leadership-cta a:focus-visible {
+  outline-color: var(--brand-gold);
+}
+
+.leadership-page button,
+.leadership-page select {
+  min-height: 42px;
+}
+
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1024px) {
+
+  .leadership-page .leadership-stats-grid,
+  .leadership-page .leadership-competency-stats-grid,
+  .leadership-page .community-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .leadership-page .leadership-impact-themes-grid,
+  .leadership-page .leadership-values-grid,
+  .leadership-page .leadership-connections-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .leadership-page .leadership-card {
+    padding: 22px;
+  }
+
+  .leadership-page .leadership-hero {
+    padding: 80px 0 60px;
+  }
+
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+  .leadership-page .leadership-hero {
+    padding: 56px 0 48px;
+  }
+
+  .leadership-page .leadership-hero-description {
+    font-size: 1rem;
+  }
+
+  .leadership-page .leadership-card-grid,
+  .leadership-page .leadership-filter-grid,
+  .leadership-page .leadership-competency-groups-grid,
+  .leadership-page .leadership-impact-themes-grid,
+  .leadership-page .leadership-values-grid,
+  .leadership-page .community-engagement-grid,
+  .leadership-page .leadership-connections-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .leadership-page .leadership-filter-container,
+  .leadership-page .leadership-consolidated-focus-card,
+  .leadership-page .leadership-consolidated-impact-card,
+  .leadership-page .leadership-distribution-card,
+  .leadership-page .leadership-practice-card,
+  .leadership-page .leadership-mentorship-card {
+    padding: 22px;
+  }
+
+  .leadership-page .leadership-professional-application,
+  .leadership-page .leadership-future-development {
+    flex-direction: column;
+    padding: 26px;
+  }
+
+  .leadership-page .leadership-philosophy-statement {
+    padding: 28px;
+  }
+
+  .leadership-page .leadership-statistics {
+    padding: 28px 0;
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE SCREENS
+======================================== */
+
+@media (max-width: 480px) {
+
+  .leadership-page .leadership-stats-grid,
+  .leadership-page .leadership-competency-stats-grid,
+  .leadership-page .community-stats-grid,
+  .leadership-page .leadership-mentorship-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .leadership-page .leadership-card-header,
+  .leadership-page .leadership-competency-group-header,
+  .leadership-page .community-engagement-header,
+  .leadership-page .leadership-practice-header,
+  .leadership-page .leadership-mentorship-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .leadership-page .leadership-card,
+  .leadership-page .leadership-competency-group-card,
+  .leadership-page .community-engagement-card {
+    padding: 20px;
+  }
+
+  .leadership-page .leadership-hero-actions,
+  .leadership-page .leadership-application-actions,
+  .leadership-page .leadership-future-actions,
+  .leadership-page .leadership-cta-actions {
+    flex-direction: column;
+  }
+
+  .leadership-page .leadership-hero-actions .btn,
+  .leadership-page .leadership-application-actions .btn,
+  .leadership-page .leadership-future-actions .btn,
+  .leadership-page .leadership-cta-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .leadership-page .leadership-distribution-label {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .leadership-page .leadership-position-main {
+    flex-direction: column;
+  }
+
+  .leadership-page .leadership-collection-summary {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .leadership-page .leadership-stat-value,
+  .leadership-page .leadership-competency-stat-value,
+  .leadership-page .community-stat-value {
+    font-size: 2rem;
+  }
+
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .leadership-page *,
+  .leadership-page *::before,
+  .leadership-page *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}

@@ -6,6 +6,8 @@ import Projects from "./pages/Projects";
 import Experience from "./pages/Experience";
 import Research from "./pages/Research";
 import Certifications from "./pages/Certifications";
+import Leadership from "./pages/Leadership";
+
 
 // Temporary page component
 function PlaceholderPage({ title, description }) {
@@ -118,14 +120,9 @@ export default function App() {
 
           {/* Leadership */}
           <Route
-            path="/leadership"
-            element={
-              <PlaceholderPage
-                title="Leadership & Involvement"
-                description="My commitment to leadership, mentorship, service, and community engagement."
-              />
-            }
-          />
+           path="/leadership" 
+           element={<Leadership />} 
+           />
 
           {/* Education */}
           <Route
