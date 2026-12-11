@@ -735,7 +735,7 @@ function resetFilters() {
             </Link>
 
             <a
-              href="https://github.com/love24-code/projects-"
+              href="https://github.com/love24-code/projects"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-secondary"

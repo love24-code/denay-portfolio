@@ -142,7 +142,7 @@ export default function Home() {
 
             <div className="hero-socials">
   <a
-    href="https://github.com/love24-code/projects-"
+    href="https://github.com/love24-code/projects"
     target="_blank"
     rel="noopener noreferrer"
     aria-label="GitHub profile"
