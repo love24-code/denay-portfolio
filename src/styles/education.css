@@ -1,0 +1,1926 @@
+/* ========================================
+   EDUCATION PAGE
+======================================== */
+
+.education-page {
+  width: 100%;
+  overflow-wrap: break-word;
+}
+
+.education-page section[id] {
+  scroll-margin-top: 100px;
+}
+
+.education-page .section-description {
+  max-width: 850px;
+}
+
+.education-page .card {
+  min-width: 0;
+}
+
+.education-page .card h3 {
+  line-height: 1.35;
+}
+
+.education-page .card p {
+  line-height: 1.75;
+}
+
+.education-page svg {
+  flex-shrink: 0;
+}
+
+
+/* ========================================
+   EDUCATION HERO
+======================================== */
+
+.education-page .education-hero {
+  background: linear-gradient(
+    135deg,
+    var(--bg-primary),
+    var(--bg-secondary)
+  );
+  padding: 100px 0 80px;
+}
+
+.education-page .education-hero h1 {
+  max-width: 1000px;
+  margin-top: 14px;
+}
+
+.education-page .education-hero-subtitle {
+  font-family: inherit;
+  font-size: clamp(1.2rem, 3vw, 1.65rem);
+  font-weight: 500;
+  margin: 24px 0 18px;
+}
+
+.education-page .education-hero-description {
+  max-width: 850px;
+  font-size: 1.05rem;
+  line-height: 1.85;
+  margin-bottom: 16px;
+}
+
+.education-page .education-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 30px;
+}
+
+
+/* ========================================
+   MAIN EDUCATION STATISTICS
+======================================== */
+
+.education-page .education-statistics {
+  background: var(--brand-green);
+  padding: 36px 0;
+}
+
+.education-page .education-stats-grid,
+.education-page .coursework-stats-grid,
+.education-page .enrichment-stats-grid,
+.education-page .aspiration-stats-grid {
+  display: grid;
+  gap: 18px;
+}
+
+.education-page .education-stats-grid,
+.education-page .enrichment-stats-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.education-page .coursework-stats-grid,
+.education-page .aspiration-stats-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.education-page .education-stat-card,
+.education-page .coursework-stat-card,
+.education-page .enrichment-stat-card,
+.education-page .aspiration-stat-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 10px;
+  min-height: 150px;
+  padding: 24px 16px;
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  border: 1px solid rgba(201, 169, 110, 0.5);
+  border-radius: var(--radius-md);
+}
+
+.education-page .education-stat-card svg,
+.education-page .coursework-stat-card svg,
+.education-page .enrichment-stat-card svg,
+.education-page .aspiration-stat-card svg {
+  color: var(--brand-gold);
+}
+
+.education-page .education-stat-value,
+.education-page .coursework-stat-value,
+.education-page .enrichment-stat-value,
+.education-page .aspiration-stat-value {
+  color: var(--brand-cream);
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.education-page .education-stat-label,
+.education-page .coursework-stat-label,
+.education-page .enrichment-stat-label,
+.education-page .aspiration-stat-label {
+  color: var(--brand-cream);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.education-page .coursework-stats-grid,
+.education-page .enrichment-stats-grid,
+.education-page .aspiration-stats-grid {
+  margin: 32px 0;
+}
+
+
+/* ========================================
+   SECTION BACKGROUNDS
+======================================== */
+
+.education-page .education-collection,
+.education-page .academic-coursework-section,
+.education-page .academic-enrichment-section,
+.education-page .graduate-aspirations-section {
+  background: var(--bg-primary);
+}
+
+.education-page .academic-disciplines-section,
+.education-page .international-education-section,
+.education-page .interdisciplinary-education-section,
+.education-page .education-connections {
+  background: var(--bg-secondary);
+}
+
+
+/* ========================================
+   COLLECTION SUMMARY
+======================================== */
+
+.education-page .education-collection-summary {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 24px;
+  margin: 24px 0;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+}
+
+.education-page .education-collection-summary strong {
+  color: var(--text-primary);
+}
+
+
+/* ========================================
+   FILTER CONTAINERS
+======================================== */
+
+.education-page .education-filter-container,
+.education-page .coursework-filter-container {
+  padding: 28px;
+  margin: 28px 0 20px;
+}
+
+.education-page .education-filter-heading,
+.education-page .coursework-filter-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 24px;
+}
+
+.education-page .education-filter-heading > div,
+.education-page .coursework-filter-heading > div {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.education-page .education-filter-heading svg,
+.education-page .coursework-filter-heading svg {
+  color: var(--accent-primary);
+}
+
+.education-page .education-filter-heading h3,
+.education-page .coursework-filter-heading h3 {
+  font-size: 1.15rem;
+}
+
+.education-page .education-reset-button,
+.education-page .coursework-reset-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 8px 12px;
+  background: transparent;
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  color: var(--accent-primary);
+  font-size: 0.85rem;
+}
+
+.education-page .education-reset-button:hover,
+.education-page .coursework-reset-button:hover {
+  background: var(--bg-secondary);
+}
+
+
+/* ========================================
+   SEARCH INPUTS
+======================================== */
+
+.education-page .education-search-group,
+.education-page .coursework-search-group {
+  margin-bottom: 20px;
+}
+
+.education-page .education-search-group label,
+.education-page .coursework-search-group label,
+.education-page .education-filter-group label,
+.education-page .coursework-filter-group label {
+  display: block;
+  color: var(--text-primary);
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.education-page .education-search-input,
+.education-page .coursework-search-input {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  padding: 0 14px;
+}
+
+.education-page .education-search-input svg,
+.education-page .coursework-search-input svg {
+  color: var(--accent-secondary);
+}
+
+.education-page .education-search-input input,
+.education-page .coursework-search-input input {
+  width: 100%;
+  min-width: 0;
+  padding: 13px 0;
+  border: none;
+  background: transparent;
+  color: var(--text-primary);
+  font: inherit;
+}
+
+.education-page .education-search-input input::placeholder,
+.education-page .coursework-search-input input::placeholder {
+  color: var(--text-secondary);
+  opacity: 0.8;
+}
+
+.education-page .education-search-input:focus-within,
+.education-page .coursework-search-input:focus-within {
+  outline: 2px solid var(--accent-secondary);
+  outline-offset: 2px;
+}
+
+.education-page .education-search-input input:focus,
+.education-page .coursework-search-input input:focus {
+  outline: none;
+}
+
+
+/* ========================================
+   FILTER SELECT MENUS
+======================================== */
+
+.education-page .education-filter-grid,
+.education-page .coursework-filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.education-page .education-filter-group select,
+.education-page .coursework-filter-group select {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font: inherit;
+  cursor: pointer;
+}
+
+.education-page .education-featured-filter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+  color: var(--text-primary);
+  cursor: pointer;
+}
+
+.education-page input[type="checkbox"] {
+  width: 17px;
+  height: 17px;
+  accent-color: var(--accent-primary);
+}
+
+.education-page .education-results-count,
+.education-page .coursework-results-count {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  margin: 20px 0;
+}
+
+.education-page .education-results-count strong,
+.education-page .coursework-results-count strong {
+  color: var(--text-primary);
+}
+
+
+/* ========================================
+   EDUCATION & COURSEWORK CARD GRIDS
+======================================== */
+
+.education-page .education-card-grid,
+.education-page .coursework-card-grid,
+.education-page .advanced-module-grid,
+.education-page .academic-connections-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 24px;
+}
+
+.education-page .education-card,
+.education-page .coursework-card {
+  position: relative;
+  padding: 28px;
+  border-top: 4px solid var(--brand-green);
+}
+
+.education-page .education-card:hover,
+.education-page .coursework-card:hover {
+  border-color: var(--accent-secondary);
+  box-shadow: var(--shadow);
+}
+
+.education-page .education-card-planned,
+.education-page .coursework-card-planned,
+.education-page .advanced-module-card {
+  border-top: 4px solid var(--brand-gold);
+}
+
+.education-page .education-card-header,
+.education-page .coursework-card-header,
+.education-page .advanced-module-header,
+.education-page .academic-connection-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.education-page .education-header-content,
+.education-page .coursework-header-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.education-page .education-card-title,
+.education-page .coursework-card-header h3 {
+  font-size: 1.35rem;
+  margin-top: 6px;
+}
+
+
+/* ========================================
+   SHARED ACADEMIC ICON CONTAINERS
+======================================== */
+
+.education-page .education-card-icon,
+.education-page .coursework-card-icon,
+.education-page .advanced-module-icon,
+.education-page .international-development-icon,
+.education-page .emerging-technology-icon,
+.education-page .academic-connection-icon,
+.education-page .graduate-research-icon,
+.education-page .academic-objective-icon,
+.education-page .academic-discipline-icon,
+.education-page .education-connection-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  background: var(--brand-green);
+  color: var(--brand-gold);
+  border-radius: var(--radius-md);
+}
+
+.education-page .education-card-icon svg,
+.education-page .coursework-card-icon svg,
+.education-page .advanced-module-icon svg {
+  color: var(--brand-gold);
+}
+
+
+/* ========================================
+   EDUCATION BADGES & STATUS
+======================================== */
+
+.education-page .education-badge-row,
+.education-page .education-meta,
+.education-page .coursework-meta,
+.education-page .enrichment-program-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.education-page .education-category,
+.education-page .education-type,
+.education-page .coursework-category,
+.education-page .advanced-module-level,
+.education-page .enrichment-program-type {
+  display: inline-block;
+  color: var(--accent-primary);
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.education-page .education-status,
+.education-page .coursework-status,
+.education-page .advanced-module-status,
+.education-page .enrichment-program-status,
+.education-page .education-featured {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.education-page .education-status-planned,
+.education-page .coursework-status-planned,
+.education-page .advanced-module-status {
+  background: rgba(201, 169, 110, 0.15);
+  color: var(--accent-secondary);
+  border-color: var(--brand-gold);
+}
+
+.education-page .education-status-completed,
+.education-page .enrichment-program-status {
+  background: rgba(34, 139, 84, 0.12);
+  color: #226b45;
+  border-color: rgba(34, 139, 84, 0.35);
+}
+
+.education-page .education-featured {
+  color: var(--accent-secondary);
+  border-color: var(--brand-gold);
+}
+
+
+/* ========================================
+   ACADEMIC INSTITUTION INFORMATION
+======================================== */
+
+.education-page .education-degree {
+  color: var(--accent-primary);
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.education-page .education-location,
+.education-page .education-date,
+.education-page .education-institution,
+.education-page .coursework-institution,
+.education-page .coursework-level,
+.education-page .enrichment-program-organization,
+.education-page .enrichment-program-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+}
+
+.education-page .education-location,
+.education-page .education-date,
+.education-page .coursework-institution {
+  margin-bottom: 10px;
+}
+
+.education-page .education-location svg,
+.education-page .education-date svg,
+.education-page .coursework-institution svg,
+.education-page .enrichment-program-organization svg {
+  color: var(--accent-secondary);
+}
+
+.education-page .education-card-description,
+.education-page .coursework-description {
+  margin: 18px 0;
+}
+
+.education-page .education-card-image {
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  margin-bottom: 20px;
+}
+
+.education-page .education-card-image img {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+
+/* ========================================
+   ACADEMIC TAGS
+======================================== */
+
+.education-page .education-tags,
+.education-page .coursework-consolidated-tags,
+.education-page .academic-connection-disciplines {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.education-page .education-competency-tag,
+.education-page .education-focus-tag,
+.education-page .education-research-tag,
+.education-page .education-minor-tag,
+.education-page .education-course-tag,
+.education-page .coursework-course-tag,
+.education-page .academic-discipline-tag,
+.education-page .coursework-anticipated-tag,
+.education-page .education-more-tag {
+  display: inline-flex;
+  align-items: center;
+  max-width: 100%;
+  padding: 6px 11px;
+  border-radius: 6px;
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  font-size: 0.78rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
+.education-page .education-minor-tag,
+.education-page .academic-discipline-tag {
+  background: rgba(153, 0, 0, 0.06);
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.education-page .education-focus-tag,
+.education-page .education-research-tag,
+.education-page .coursework-anticipated-tag {
+  background: rgba(201, 169, 110, 0.12);
+  border-color: rgba(201, 169, 110, 0.6);
+  color: var(--accent-secondary);
+}
+
+.education-page .education-more-tag {
+  background: transparent;
+  border-style: dashed;
+  color: var(--text-secondary);
+}
+
+
+/* ========================================
+   CARD DETAIL SECTIONS
+======================================== */
+
+.education-page .education-minors,
+.education-page .education-highlights,
+.education-page .education-competencies,
+.education-page .education-focus-areas,
+.education-page .education-research-interests,
+.education-page .coursework-preview,
+.education-page .coursework-competencies,
+.education-page .coursework-detail-section,
+.education-page .advanced-module-competencies,
+.education-page .enrichment-program-activities,
+.education-page .enrichment-program-competencies,
+.education-page .academic-connection-applications {
+  margin-top: 22px;
+}
+
+.education-page .education-card h4,
+.education-page .coursework-card h4,
+.education-page .advanced-module-card h4,
+.education-page .enrichment-program-card h4,
+.education-page .academic-connection-card h4,
+.education-page .international-feature-highlights h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  margin-bottom: 12px;
+}
+
+.education-page .education-card h4 svg,
+.education-page .coursework-card h4 svg,
+.education-page .advanced-module-card h4 svg,
+.education-page .enrichment-program-card h4 svg,
+.education-page .academic-connection-card h4 svg,
+.education-page .international-feature-highlights h4 svg {
+  color: var(--accent-primary);
+}
+
+
+/* ========================================
+   ACADEMIC DETAIL LISTS
+======================================== */
+
+.education-page .education-detail-list,
+.education-page .coursework-detail-list,
+.education-page .enrichment-activity-list,
+.education-page .academic-application-list {
+  list-style: none;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+
+.education-page .education-detail-list li,
+.education-page .coursework-detail-list li,
+.education-page .enrichment-activity-list li,
+.education-page .academic-application-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.65;
+}
+
+.education-page .education-detail-list svg,
+.education-page .coursework-detail-list svg,
+.education-page .enrichment-activity-list svg,
+.education-page .academic-application-list svg {
+  color: var(--accent-secondary);
+  margin-top: 4px;
+}
+
+
+/* ========================================
+   EXPANDABLE CARD DETAILS
+======================================== */
+
+.education-page .education-expanded-details,
+.education-page .coursework-expanded-details {
+  margin-top: 22px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-color);
+}
+
+.education-page [hidden] {
+  display: none !important;
+}
+
+.education-page .education-details-button,
+.education-page .coursework-details-button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  width: 100%;
+  padding: 13px 15px;
+  margin-top: 24px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: left;
+  transition: var(--transition);
+}
+
+.education-page .education-details-button:hover,
+.education-page .coursework-details-button:hover,
+.education-page .education-details-button.expanded,
+.education-page .coursework-details-button.expanded {
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  border-color: var(--brand-gold);
+}
+
+
+/* ========================================
+   EDUCATION TEXT LINKS
+======================================== */
+
+.education-page .education-text-link,
+.education-page .education-website-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent-primary);
+  font-weight: 600;
+  font-size: 0.9rem;
+  margin-top: 20px;
+}
+
+.education-page .education-text-link:hover,
+.education-page .education-website-link:hover {
+  color: var(--accent-secondary);
+}
+
+
+/* ========================================
+   EMPTY SEARCH RESULTS
+======================================== */
+
+.education-page .education-empty-state,
+.education-page .coursework-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 16px;
+  padding: 55px 24px;
+}
+
+.education-page .education-empty-state svg,
+.education-page .coursework-empty-state svg {
+  color: var(--accent-secondary);
+}
+
+
+/* ========================================
+   ACADEMIC DISCIPLINES
+======================================== */
+
+.education-page .academic-disciplines-grid,
+.education-page .education-disciplines-grid,
+.education-page .education-connections-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.education-page .academic-discipline-card,
+.education-page .education-discipline-card,
+.education-page .education-connection-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 26px;
+}
+
+.education-page .academic-discipline-card > svg,
+.education-page .education-discipline-card > svg,
+.education-page .education-connection-card > svg {
+  color: var(--accent-primary);
+}
+
+
+/* ========================================
+   COURSEWORK CARD SUMMARY
+======================================== */
+
+.education-page .coursework-card-summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  padding: 16px 10px;
+  margin: 20px 0;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-sm);
+}
+
+.education-page .coursework-card-summary > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 5px;
+}
+
+.education-page .coursework-card-summary svg {
+  color: var(--accent-secondary);
+}
+
+.education-page .coursework-card-summary strong {
+  color: var(--text-primary);
+  font-size: 1.2rem;
+}
+
+.education-page .coursework-card-summary span {
+  color: var(--text-secondary);
+  font-size: 0.72rem;
+}
+
+
+/* ========================================
+   SHARED SUBSECTION HEADINGS
+======================================== */
+
+.education-page .coursework-competency-heading,
+.education-page .advanced-coursework-heading,
+.education-page .international-development-heading,
+.education-page .emerging-technology-heading,
+.education-page .academic-connections-heading,
+.education-page .graduate-research-heading,
+.education-page .academic-objectives-heading {
+  margin: 48px 0 24px;
+}
+
+.education-page .coursework-competency-heading h3,
+.education-page .advanced-coursework-heading h3,
+.education-page .international-development-heading h3,
+.education-page .emerging-technology-heading h3,
+.education-page .academic-connections-heading h3,
+.education-page .graduate-research-heading h3,
+.education-page .academic-objectives-heading h3 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.4rem, 3vw, 1.85rem);
+  margin: 10px 0 12px;
+}
+
+.education-page .coursework-competency-heading p,
+.education-page .advanced-coursework-heading p,
+.education-page .international-development-heading p,
+.education-page .emerging-technology-heading p,
+.education-page .academic-connections-heading p,
+.education-page .graduate-research-heading p,
+.education-page .academic-objectives-heading p {
+  max-width: 850px;
+}
+
+
+/* ========================================
+   CONSOLIDATED COMPETENCY PANELS
+======================================== */
+
+.education-page .coursework-competency-panel,
+.education-page .coursework-anticipated-panel,
+.education-page .coursework-focus-panel {
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.education-page .coursework-anticipated-panel {
+  border-left: 4px solid var(--brand-gold);
+}
+
+.education-page .coursework-panel-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 18px;
+}
+
+.education-page .coursework-panel-heading > svg {
+  color: var(--accent-primary);
+}
+
+.education-page .coursework-panel-heading h3 {
+  margin-bottom: 6px;
+}
+
+.education-page .coursework-panel-heading p {
+  font-size: 0.88rem;
+}
+
+
+/* ========================================
+   ACADEMIC INFORMATION NOTES
+======================================== */
+
+.education-page .coursework-planned-note,
+.education-page .coursework-accuracy-note,
+.education-page .international-study-note,
+.education-page .graduate-aspirations-note,
+.education-page .education-accuracy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 18px;
+  margin: 24px 0;
+  background: rgba(201, 169, 110, 0.1);
+  border: 1px solid rgba(201, 169, 110, 0.5);
+  border-left: 4px solid var(--brand-gold);
+  border-radius: var(--radius-sm);
+}
+
+.education-page .coursework-planned-note svg,
+.education-page .coursework-accuracy-note svg,
+.education-page .international-study-note svg,
+.education-page .graduate-aspirations-note svg,
+.education-page .education-accuracy-note svg {
+  color: var(--accent-secondary);
+  margin-top: 3px;
+}
+
+.education-page .coursework-planned-note p,
+.education-page .coursework-accuracy-note p,
+.education-page .international-study-note p,
+.education-page .graduate-aspirations-note p,
+.education-page .education-accuracy-note p {
+  font-size: 0.85rem;
+  line-height: 1.7;
+}
+
+
+/* ========================================
+   INTERNATIONAL EDUCATION FEATURE
+======================================== */
+
+.education-page .international-feature-card {
+  padding: 0;
+  overflow: hidden;
+  border-top: 4px solid var(--brand-gold);
+}
+
+.education-page .international-feature-image img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: cover;
+}
+
+.education-page .international-feature-content {
+  padding: 34px;
+}
+
+.education-page .international-feature-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.education-page .international-feature-icon,
+.education-page .enrichment-program-icon,
+.education-page .enrichment-research-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 70px;
+  height: 70px;
+  flex-shrink: 0;
+  background: var(--brand-green);
+  color: var(--brand-gold);
+  border-radius: var(--radius-md);
+}
+
+.education-page .international-feature-header h3 {
+  font-size: clamp(1.4rem, 3vw, 1.9rem);
+  margin: 6px 0;
+}
+
+.education-page .international-feature-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px 22px;
+  margin-bottom: 24px;
+}
+
+.education-page .international-feature-meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.88rem;
+  color: var(--text-secondary);
+}
+
+.education-page .international-feature-meta svg {
+  color: var(--accent-secondary);
+}
+
+.education-page .international-feature-meta .education-status-planned {
+  color: var(--accent-secondary);
+}
+
+.education-page .international-feature-content > p {
+  margin-bottom: 16px;
+}
+
+.education-page .international-feature-highlights {
+  padding: 22px;
+  margin: 24px 0;
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+}
+
+
+/* ========================================
+   ADVANCED MODULE CARDS
+======================================== */
+
+.education-page .advanced-module-card {
+  padding: 26px;
+  height: 100%;
+}
+
+.education-page .advanced-module-header h3 {
+  margin-top: 6px;
+}
+
+.education-page .advanced-module-description {
+  margin: 18px 0;
+}
+
+
+/* ========================================
+   INTERNATIONAL DEVELOPMENT
+   EMERGING TECHNOLOGIES
+   GRADUATE RESEARCH
+   ACADEMIC OBJECTIVES
+======================================== */
+
+.education-page .international-development-grid,
+.education-page .graduate-research-grid,
+.education-page .academic-objectives-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.education-page .emerging-technology-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.education-page .international-development-card,
+.education-page .emerging-technology-card,
+.education-page .graduate-research-card,
+.education-page .academic-objective-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  padding: 24px;
+  height: 100%;
+}
+
+.education-page .international-development-card h3,
+.education-page .emerging-technology-card h3,
+.education-page .graduate-research-card h3,
+.education-page .academic-objective-card h3 {
+  font-size: 1.12rem;
+}
+
+.education-page .international-development-card p,
+.education-page .emerging-technology-card p,
+.education-page .graduate-research-card p,
+.education-page .academic-objective-card p {
+  font-size: 0.9rem;
+}
+
+
+/* ========================================
+   ACADEMIC ENRICHMENT PROGRAMS
+======================================== */
+
+.education-page .enrichment-program-grid {
+  display: grid;
+  gap: 24px;
+}
+
+.education-page .enrichment-program-card {
+  padding: 32px;
+  border-top: 4px solid var(--brand-green);
+}
+
+.education-page .enrichment-program-header,
+.education-page .enrichment-research-header {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.education-page .enrichment-program-header-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.education-page .enrichment-program-header h3 {
+  font-size: clamp(1.3rem, 3vw, 1.7rem);
+  margin: 8px 0 10px;
+}
+
+.education-page .enrichment-program-description {
+  margin: 20px 0;
+}
+
+.education-page .enrichment-program-activities {
+  background: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  padding: 22px;
+}
+
+.education-page .enrichment-research-card {
+  padding: 30px;
+  margin-top: 32px;
+}
+
+.education-page .enrichment-research-card > p {
+  margin-bottom: 16px;
+}
+
+
+/* ========================================
+   INTERDISCIPLINARY FOUNDATION
+======================================== */
+
+.education-page .interdisciplinary-foundation-card {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: 32px;
+  padding: 34px;
+}
+
+.education-page .interdisciplinary-foundation-content h3 {
+  font-size: 1.5rem;
+  margin: 12px 0 18px;
+}
+
+.education-page .interdisciplinary-foundation-content > p {
+  margin-bottom: 16px;
+}
+
+.education-page .interdisciplinary-diagram {
+  background: var(--bg-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+}
+
+.education-page .interdisciplinary-diagram-svg {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  height: auto;
+  margin: 0 auto;
+}
+
+.education-page .interdisciplinary-diagram-caption {
+  text-align: center;
+  font-size: 0.8rem;
+  margin-top: 10px;
+}
+
+
+/* ========================================
+   INTERDISCIPLINARY CONNECTION CARDS
+======================================== */
+
+.education-page .academic-connection-card {
+  padding: 26px;
+  height: 100%;
+}
+
+.education-page .academic-connection-header {
+  align-items: center;
+}
+
+.education-page .academic-connection-description {
+  margin: 20px 0;
+}
+
+.education-page .academic-connection-applications {
+  padding-top: 18px;
+  border-top: 1px solid var(--border-color);
+}
+
+
+/* ========================================
+   DARK GREEN FEATURE PANELS
+======================================== */
+
+.education-page .coursework-application,
+.education-page .enrichment-application,
+.education-page .aspiration-application,
+.education-page .graduate-aspiration-feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 24px;
+  padding: 36px;
+  margin-top: 36px;
+  background: var(--brand-green);
+  border: 1px solid rgba(201, 169, 110, 0.5);
+  border-radius: var(--radius-lg);
+  color: var(--brand-cream);
+}
+
+.education-page .coursework-application-icon,
+.education-page .enrichment-application-icon,
+.education-page .aspiration-application-icon,
+.education-page .graduate-aspiration-feature-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 74px;
+  height: 74px;
+  flex-shrink: 0;
+  border: 1px solid var(--brand-gold);
+  border-radius: var(--radius-md);
+  color: var(--brand-gold);
+}
+
+.education-page .coursework-application-content,
+.education-page .enrichment-application-content,
+.education-page .aspiration-application-content,
+.education-page .graduate-aspiration-feature-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.education-page .coursework-application h3,
+.education-page .enrichment-application h3,
+.education-page .aspiration-application h3,
+.education-page .graduate-aspiration-feature h3 {
+  color: var(--brand-cream);
+  font-size: clamp(1.35rem, 3vw, 1.85rem);
+  margin: 10px 0 18px;
+}
+
+.education-page .coursework-application p,
+.education-page .enrichment-application p,
+.education-page .aspiration-application p,
+.education-page .graduate-aspiration-feature p {
+  color: var(--brand-cream);
+  line-height: 1.8;
+  margin-bottom: 14px;
+}
+
+.education-page .coursework-application .eyebrow,
+.education-page .enrichment-application .eyebrow,
+.education-page .aspiration-application .eyebrow,
+.education-page .graduate-aspiration-feature .eyebrow {
+  color: var(--brand-gold);
+}
+
+.education-page .coursework-application-actions,
+.education-page .enrichment-application-actions,
+.education-page .aspiration-application-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.education-page .coursework-application .btn-secondary,
+.education-page .enrichment-application .btn-secondary,
+.education-page .aspiration-application .btn-secondary {
+  color: var(--brand-cream);
+  border-color: var(--brand-gold);
+}
+
+.education-page .coursework-application .btn-secondary:hover,
+.education-page .enrichment-application .btn-secondary:hover,
+.education-page .aspiration-application .btn-secondary:hover {
+  background: var(--brand-cream);
+  color: var(--brand-green);
+}
+
+
+/* ========================================
+   GRADUATE EDUCATION PATHWAY
+======================================== */
+
+.education-page .graduate-pathway {
+  margin: 40px 0;
+}
+
+.education-page .graduate-pathway > h3 {
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+.education-page .graduate-pathway-grid {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    30px
+    minmax(0, 1fr)
+    30px
+    minmax(0, 1fr);
+  align-items: stretch;
+  gap: 14px;
+  margin-top: 24px;
+}
+
+.education-page .graduate-pathway-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 14px;
+  padding: 26px 20px;
+  border-top: 4px solid var(--brand-gold);
+}
+
+.education-page .graduate-pathway-card > svg {
+  color: var(--accent-primary);
+}
+
+.education-page .graduate-pathway-stage {
+  color: var(--accent-secondary);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.education-page .graduate-pathway-card h4 {
+  font-size: 1.15rem;
+}
+
+.education-page .graduate-pathway-card p {
+  font-size: 0.88rem;
+}
+
+.education-page .graduate-pathway-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent-secondary);
+}
+
+
+/* ========================================
+   EDUCATION CALL TO ACTION
+======================================== */
+
+.education-page .education-cta {
+  background: var(--brand-green);
+  color: var(--brand-cream);
+}
+
+.education-page .education-cta-content {
+  max-width: 850px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.education-page .education-cta-content > svg {
+  color: var(--brand-gold);
+  margin-bottom: 18px;
+}
+
+.education-page .education-cta h2 {
+  color: var(--brand-cream);
+  margin: 14px 0 18px;
+}
+
+.education-page .education-cta p {
+  color: var(--brand-cream);
+}
+
+.education-page .education-cta .eyebrow {
+  color: var(--brand-gold);
+}
+
+.education-page .education-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+  margin-top: 28px;
+}
+
+.education-page .education-cta .btn-secondary {
+  color: var(--brand-cream);
+  border-color: var(--brand-gold);
+}
+
+.education-page .education-cta .btn-secondary:hover {
+  background: var(--brand-cream);
+  color: var(--brand-green);
+}
+
+
+/* ========================================
+   DARK MODE
+======================================== */
+
+[data-theme="dark"] .education-page .education-statistics,
+[data-theme="dark"] .education-page .education-cta,
+[data-theme="dark"] .education-page .education-stat-card,
+[data-theme="dark"] .education-page .coursework-stat-card,
+[data-theme="dark"] .education-page .enrichment-stat-card,
+[data-theme="dark"] .education-page .aspiration-stat-card,
+[data-theme="dark"] .education-page .coursework-application,
+[data-theme="dark"] .education-page .enrichment-application,
+[data-theme="dark"] .education-page .aspiration-application,
+[data-theme="dark"] .education-page .graduate-aspiration-feature {
+  background: #0a1c17;
+}
+
+[data-theme="dark"] .education-page .education-card,
+[data-theme="dark"] .education-page .coursework-card,
+[data-theme="dark"] .education-page .enrichment-program-card {
+  border-top-color: var(--brand-gold);
+}
+
+[data-theme="dark"] .education-page .education-status-completed,
+[data-theme="dark"] .education-page .enrichment-program-status {
+  color: #8fdfad;
+}
+
+[data-theme="dark"] .education-page .education-card-icon,
+[data-theme="dark"] .education-page .coursework-card-icon,
+[data-theme="dark"] .education-page .advanced-module-icon,
+[data-theme="dark"] .education-page .international-development-icon,
+[data-theme="dark"] .education-page .emerging-technology-icon,
+[data-theme="dark"] .education-page .academic-connection-icon,
+[data-theme="dark"] .education-page .graduate-research-icon,
+[data-theme="dark"] .education-page .academic-objective-icon,
+[data-theme="dark"] .education-page .international-feature-icon,
+[data-theme="dark"] .education-page .enrichment-program-icon,
+[data-theme="dark"] .education-page .enrichment-research-icon {
+  background: #0a1c17;
+  border: 1px solid var(--border-color);
+}
+
+[data-theme="dark"] .education-page .interdisciplinary-diagram {
+  background: #eadcc3;
+}
+
+[data-theme="dark"] .education-page .interdisciplinary-diagram-caption {
+  color: #475b52;
+}
+
+
+/* ========================================
+   KEYBOARD ACCESSIBILITY
+======================================== */
+
+.education-page button:focus-visible,
+.education-page a:focus-visible,
+.education-page select:focus-visible,
+.education-page input[type="checkbox"]:focus-visible {
+  outline: 3px solid var(--accent-secondary);
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   TABLET RESPONSIVENESS
+======================================== */
+
+@media (max-width: 1024px) {
+
+  .education-page .education-stats-grid,
+  .education-page .enrichment-stats-grid,
+  .education-page .emerging-technology-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .education-page .international-development-grid,
+  .education-page .graduate-research-grid,
+  .education-page .academic-objectives-grid,
+  .education-page .academic-disciplines-grid,
+  .education-page .education-disciplines-grid,
+  .education-page .education-connections-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .education-page .interdisciplinary-foundation-card {
+    grid-template-columns: 1fr;
+  }
+
+  .education-page .graduate-pathway-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-page .graduate-pathway-arrow {
+    transform: rotate(90deg);
+    min-height: 28px;
+  }
+
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVENESS
+======================================== */
+
+@media (max-width: 768px) {
+
+  .education-page .education-hero {
+    padding: 60px 0;
+  }
+
+  .education-page .education-card-grid,
+  .education-page .coursework-card-grid,
+  .education-page .advanced-module-grid,
+  .education-page .academic-connections-grid,
+  .education-page .education-filter-grid,
+  .education-page .coursework-filter-grid,
+  .education-page .academic-disciplines-grid,
+  .education-page .education-disciplines-grid,
+  .education-page .education-connections-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-page .coursework-stats-grid,
+  .education-page .aspiration-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .education-page .education-card,
+  .education-page .coursework-card,
+  .education-page .international-feature-content,
+  .education-page .enrichment-program-card,
+  .education-page .interdisciplinary-foundation-card,
+  .education-page .enrichment-research-card,
+  .education-page .education-filter-container,
+  .education-page .coursework-filter-container {
+    padding: 22px;
+  }
+
+  .education-page .coursework-application,
+  .education-page .enrichment-application,
+  .education-page .aspiration-application,
+  .education-page .graduate-aspiration-feature {
+    flex-direction: column;
+    padding: 26px;
+    gap: 18px;
+  }
+
+  .education-page .international-feature-header,
+  .education-page .enrichment-program-header,
+  .education-page .enrichment-research-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .education-page .education-hero-description {
+    font-size: 0.98rem;
+  }
+
+}
+
+
+/* ========================================
+   SMALL MOBILE DEVICES
+======================================== */
+
+@media (max-width: 480px) {
+
+  .education-page .education-stats-grid,
+  .education-page .coursework-stats-grid,
+  .education-page .enrichment-stats-grid,
+  .education-page .aspiration-stats-grid,
+  .education-page .international-development-grid,
+  .education-page .emerging-technology-grid,
+  .education-page .graduate-research-grid,
+  .education-page .academic-objectives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .education-page .education-stat-card,
+  .education-page .coursework-stat-card,
+  .education-page .enrichment-stat-card,
+  .education-page .aspiration-stat-card {
+    min-height: 120px;
+  }
+
+  .education-page .education-card-header,
+  .education-page .coursework-card-header,
+  .education-page .advanced-module-header,
+  .education-page .academic-connection-header {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .education-page .education-card,
+  .education-page .coursework-card,
+  .education-page .advanced-module-card,
+  .education-page .academic-connection-card {
+    padding: 20px;
+  }
+
+  .education-page .education-hero-actions,
+  .education-page .education-cta-actions,
+  .education-page .coursework-application-actions,
+  .education-page .enrichment-application-actions,
+  .education-page .aspiration-application-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .education-page .education-hero-actions .btn,
+  .education-page .education-cta-actions .btn,
+  .education-page .coursework-application-actions .btn,
+  .education-page .enrichment-application-actions .btn,
+  .education-page .aspiration-application-actions .btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .education-page .coursework-card-summary {
+    gap: 5px;
+    padding: 12px 6px;
+  }
+
+  .education-page .coursework-card-summary span {
+    font-size: 0.68rem;
+  }
+
+  .education-page .interdisciplinary-diagram {
+    padding: 10px;
+  }
+
+  .education-page .education-filter-heading,
+  .education-page .coursework-filter-heading {
+    align-items: flex-start;
+  }
+
+}
+
+
+/* ========================================
+   REDUCED MOTION
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .education-page *,
+  .education-page *::before,
+  .education-page *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+
+}
+
+/* ========================================
+   EDUCATION CARD - QUALIFICATION CORRECTIONS
+======================================== */
+
+.education-page .education-degree-panel {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent-primary);
+  border-radius: var(--radius-md);
+  padding: 22px;
+  margin: 24px 0;
+}
+
+.education-page .education-degree-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  color: var(--accent-secondary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+}
+
+.education-page .education-degree-title {
+  font-size: 1.2rem;
+  line-height: 1.5;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.education-page .education-degree-field {
+  color: var(--text-secondary);
+  margin-bottom: 16px;
+}
+
+
+/* ========================================
+   MAJORS, MINORS & CONCENTRATIONS
+======================================== */
+
+.education-page .education-qualification-group {
+  margin-top: 20px;
+}
+
+.education-page .education-qualification-group h5 {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.education-page .education-qualification-group h5 svg {
+  color: var(--accent-primary);
+}
+
+.education-page .education-major-tag,
+.education-page .education-concentration-tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 12px;
+  border-radius: 6px;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.education-page .education-major-tag {
+  background: var(--brand-green);
+  color: var(--brand-cream);
+  border: 1px solid var(--brand-gold);
+}
+
+.education-page .education-concentration-tag {
+  background: var(--bg-card);
+  color: var(--accent-secondary);
+  border: 1px solid var(--brand-gold);
+}
+
+.education-page .education-graduation-date {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+  margin: 14px 0;
+}
+
+.education-page .education-coursework-note {
+  font-size: 0.8rem;
+  margin-top: 12px;
+  line-height: 1.6;
+}
+
+
+/* ========================================
+   EXPANDED ACADEMIC DETAIL SPACING
+======================================== */
+
+.education-page .education-detail-section,
+.education-page .education-tag-section,
+.education-page .education-additional-competencies,
+.education-page .education-research-areas {
+  margin-top: 26px;
+}
+
+.education-page .education-expanded-details > section
+  + section {
+  padding-top: 22px;
+  border-top: 1px solid var(--border-color);
+}
+
+.education-page .education-detail-section h4,
+.education-page .education-tag-section h4 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+  line-height: 1.5;
+}
+
+.education-page .education-detail-section h4 svg,
+.education-page .education-tag-section h4 svg {
+  color: var(--accent-primary);
+}
+
+.education-page .education-detail-list {
+  gap: 14px;
+}
+
+.education-page .education-expanded-details
+.education-tags {
+  gap: 9px;
+  margin-top: 14px;
+  margin-bottom: 8px;
+}
+
+
+/* ========================================
+   DISCIPLINE CARD CORRECTIONS
+======================================== */
+
+.education-page .education-discipline-header {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.education-page .education-discipline-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 52px;
+  height: 52px;
+  flex-shrink: 0;
+  background: var(--brand-green);
+  color: var(--brand-gold);
+  border-radius: var(--radius-md);
+}
+
+.education-page .education-discipline-qualification {
+  color: var(--accent-primary);
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.education-page .education-discipline-focus {
+  width: 100%;
+  margin-top: 8px;
+  padding-top: 18px;
+  border-top: 1px solid var(--border-color);
+}
+
+.education-page .education-discipline-focus h4 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+}
+
+.education-page .education-discipline-focus h4 svg {
+  color: var(--accent-primary);
+}
+
+
+/* ========================================
+   DARK MODE CORRECTIONS
+======================================== */
+
+[data-theme="dark"] .education-page .education-degree-panel {
+  background: var(--bg-secondary);
+  border-left-color: var(--brand-gold);
+}
+
+[data-theme="dark"] .education-page .education-major-tag {
+  background: #0a1c17;
+  color: var(--brand-cream);
+}
+
+
+/* ========================================
+   MOBILE QUALIFICATION CORRECTIONS
+======================================== */
+
+@media (max-width: 480px) {
+
+  .education-page .education-degree-panel {
+    padding: 16px;
+  }
+
+  .education-page .education-degree-title {
+    font-size: 1.05rem;
+  }
+
+  .education-page .education-discipline-header {
+    align-items: flex-start;
+  }
+
+}
