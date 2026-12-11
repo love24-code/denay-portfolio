@@ -8,6 +8,8 @@ import {
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import ScrollToTop from "./components/ScrollToTop";
+import SEO from "./components/SEO";
+import StructuredData from "./components/StructuredData";
 
 import Home from "./pages/Home";
 import About from "./pages/About";
@@ -54,7 +56,8 @@ export default function App() {
     <BrowserRouter>
 
       <ScrollToTop />
-
+<SEO />
+      <StructuredData />
       <div className="portfolio-app">
 
         <Navbar />
