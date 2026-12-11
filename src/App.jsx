@@ -8,39 +8,7 @@ import Research from "./pages/Research";
 import Certifications from "./pages/Certifications";
 import Leadership from "./pages/Leadership";
 import Education from "./pages/Education";
-
-// Temporary page component
-function PlaceholderPage({ title, description }) {
-  return (
-    <section className="section">
-      <div className="container">
-
-        <p className="eyebrow">
-          Denay Stokely | Portfolio
-        </p>
-
-        <h1 style={{ marginTop: "16px" }}>
-          {title}
-        </h1>
-
-        <div className="accent-line" />
-
-        <p className="section-description">
-          {description}
-        </p>
-
-        <div className="card">
-          <h3>Coming Soon</h3>
-
-          <p style={{ marginTop: "12px" }}>
-            This section is currently under development.
-          </p>
-        </div>
-
-      </div>
-    </section>
-  );
-}
+import Contact from "./pages/Contact";
 
 // Page not found
 function NotFoundPage() {
@@ -133,14 +101,8 @@ export default function App() {
           {/* Contact */}
           <Route
             path="/contact"
-            element={
-              <PlaceholderPage
-                title="Contact"
-                description="Connect with me regarding professional opportunities, research, and collaboration."
-              />
-            }
+            element={<Contact />}
           />
-
           {/* 404 */}
           <Route
             path="*"
