@@ -336,3 +336,35 @@ img {
   background: var(--brand-crimson);
   color: var(--brand-cream);
 }
+/* ======================================================
+   APPLICATION-WIDE PAGE LAYOUT
+====================================================== */
+
+#root {
+  min-height: 100vh;
+  width: 100%;
+}
+
+.portfolio-app {
+  display: flex;
+  flex-direction: column;
+
+  min-height: 100vh;
+  min-height: 100dvh;
+
+  width: 100%;
+
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.portfolio-content {
+  flex: 1 0 auto;
+
+  width: 100%;
+  min-width: 0;
+}
+
+.portfolio-app > .site-footer {
+  flex-shrink: 0;
+}

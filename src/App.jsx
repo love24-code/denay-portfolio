@@ -1,5 +1,14 @@
-import { BrowserRouter, Routes, Route, Link } from "react-router-dom";
+import {
+  BrowserRouter,
+  Routes,
+  Route,
+  Link,
+} from "react-router-dom";
+
 import Navbar from "./components/Navbar";
+import Footer from "./components/Footer";
+import ScrollToTop from "./components/ScrollToTop";
+
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Projects from "./pages/Projects";
@@ -44,74 +53,73 @@ export default function App() {
   return (
     <BrowserRouter>
 
-      <Navbar />
+      <ScrollToTop />
 
-      <main id="main-content">
+      <div className="portfolio-app">
 
-        <Routes>
+        <Navbar />
 
-          {/* Homepage */}
-          <Route
-            path="/"
-            element={<Home />}
-          />
+        <div className="portfolio-content">
 
-          {/* About */}
-           <Route
-            path="/about" 
-            element={<About />}
-           />
+          <Routes>
 
-          {/* Projects */}
-           <Route 
-            path="/projects"
-            element={<Projects />}
-          />
+            <Route
+              path="/"
+              element={<Home />}
+            />
 
-          {/* Experience */}
-          <Route
-            path="/experience"
-            element={<Experience />}
-          />
+            <Route
+              path="/about"
+              element={<About />}
+            />
 
-          {/* Research */}
-          <Route 
-            path="/research" 
-            element={<Research />} 
-          />
+            <Route
+              path="/projects"
+              element={<Projects />}
+            />
 
-          {/* Certifications */}
-          <Route
-            path="/certifications"
-            element={<Certifications />}
-          />
+            <Route
+              path="/experience"
+              element={<Experience />}
+            />
 
-          {/* Leadership */}
-          <Route
-           path="/leadership" 
-           element={<Leadership />} 
-          />
+            <Route
+              path="/research"
+              element={<Research />}
+            />
 
-          {/* Education */}
-          <Route 
-            path="/education" 
-            element={<Education />} 
-          />
+            <Route
+              path="/certifications"
+              element={<Certifications />}
+            />
 
-          {/* Contact */}
-          <Route
-            path="/contact"
-            element={<Contact />}
-          />
-          {/* 404 */}
-          <Route
-            path="*"
-            element={<NotFoundPage />}
-          />
+            <Route
+              path="/leadership"
+              element={<Leadership />}
+            />
 
-        </Routes>
+            <Route
+              path="/education"
+              element={<Education />}
+            />
 
-      </main>
+            <Route
+              path="/contact"
+              element={<Contact />}
+            />
+
+            <Route
+              path="*"
+              element={<NotFoundPage />}
+            />
+
+          </Routes>
+
+        </div>
+
+        <Footer />
+
+      </div>
 
     </BrowserRouter>
   );
