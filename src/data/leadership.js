@@ -672,7 +672,7 @@ export const leadershipImpactAreas = [
 
 
 // ========================================
-// DEFAULT EXPORT
+// DEFAULT EXPORTw
 // ========================================
 
 export default leadership;

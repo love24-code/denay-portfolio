@@ -11,7 +11,8 @@ export const experience = [
     location: "San Marcos, California",
 
     startDate: "Spring 2024",
-
+    startYear:2024,
+    startMonth: 1,
     endDate: "Present",
 
     current: true,
@@ -89,8 +90,10 @@ export const experience = [
     location: "San Marcos, California",
 
     startDate: "January 2024",
-
-    endDate: "Present",
+    startYear: 2024,
+    startMonth: 1,
+    endDate: "2026",
+    endYear: 2026,
 
     current: true,
 
@@ -187,6 +190,9 @@ export const experience = [
     location: "Remote",
 
     startDate: "Summer 2024",
+
+    startMonth: 6,
+    startYear: 2024,
 
     endDate: "Present",
 

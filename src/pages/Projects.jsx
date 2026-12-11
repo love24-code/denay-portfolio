@@ -237,7 +237,7 @@ function resetFilters() {
           <div className="projects-hero-actions">
 
             <a
-              href="https://github.com/love24-code"
+              href="https://github.com/love24-code/projects-"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-primary"
@@ -735,7 +735,7 @@ function resetFilters() {
             </Link>
 
             <a
-              href="https://github.com/love24-code"
+              href="https://github.com/love24-code/projects-"
               target="_blank"
               rel="noopener noreferrer"
               className="btn btn-secondary"
