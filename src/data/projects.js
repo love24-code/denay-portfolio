@@ -67,73 +67,125 @@ export const projects = [
     image: null,
   },
 
+  
   {
     id: "f1-championship-prediction",
-    title: "Formula 1 World Championship Prediction",
-    subtitle: "Predictive Machine Learning in Motorsports",
+    title: "Grid Intelligence",
+    subtitle: "Motorsport Predictive Analytics Platform",
 
     categories: [
+      "Software Engineering",
       "Artificial Intelligence",
       "Data Analytics",
       "Research",
     ],
 
-    type: "Artificial Intelligence | Academic Project",
-    status: "Completed",
+    type: "Machine Learning | Independent & Academic Project",
+    status: "Ongoing",
     startYear: 2026,
     endYear: 2026,
-    role: "Machine Learning Developer & Data Analyst",
+    role: "Software Engineer & Machine Learning Developer",
     featured: true,
 
     description:
-      "A supervised machine learning project predicting eventual Formula 1 World Drivers' Champions using historical race data and season checkpoints.",
+      "An interactive motorsport predictive analytics platform that uses historical racing data and machine learning to predict championship outcomes, evaluate model performance, and identify influential performance factors.",
 
     objective:
-      "Investigate whether historical performance and championship progression can be used to predict the eventual World Drivers' Champion.",
+      "Develop a scalable motorsport intelligence platform that combines predictive machine learning, historical data analysis, and interactive data visualization to investigate championship outcomes across multiple racing series.",
 
     contributions: [
-      "Integrated 13 historical Formula 1 datasets.",
-      "Cleaned and processed racing data from 1950 through 2024.",
-      "Engineered 38 predictive features.",
-      "Constructed a dataset containing 7,096 observations.",
-      "Implemented season checkpoints at 25%, 50%, 75%, and 100%.",
-      "Used chronological training, validation, and testing splits.",
+      "Integrated 13 historical Formula 1 datasets spanning 1950 through 2024.",
+      "Engineered 38 predictive features and constructed 7,096 championship observations.",
+      "Implemented championship prediction checkpoints at 25%, 50%, and 75% of each season.",
+      "Used chronological training, validation, and testing splits to evaluate model generalization.",
       "Addressed significant class imbalance through appropriate evaluation metrics.",
-      "Trained and tuned machine learning models.",
+      "Trained and tuned Random Forest and XGBoost classification models.",
+      "Compared machine learning performance against a championship standings baseline.",
+      "Developed an interactive React dashboard with historical season, checkpoint, and model selection.",
+      "Implemented interactive model comparison and feature importance visualizations.",
+      "Designed a modular architecture to support multiple motorsport series.",
+      "Developed a data validation pipeline that passed 51 validation checks.",
+      "Deployed the application using Vercel and GitHub.",
     ],
 
     technologies: [
       "Python",
+      "JavaScript",
+      "React",
+      "Vite",
+      "CSS",
       "Pandas",
       "NumPy",
       "Scikit-learn",
       "Random Forest",
-      "Machine Learning",
+      "XGBoost",
       "Matplotlib",
-      "Google Colab",
+      "Recharts",
+      "Joblib",
+      "JSON",
+      "Git",
+      "GitHub",
+      "Vercel",
     ],
 
     results: [
-      "80.6% held-out Top-1 accuracy",
-      "100% held-out Top-3 accuracy",
-      "7,096 observations",
+      "80.56% held-out Top-1 accuracy for Random Forest and XGBoost",
+      "100% held-out Top-3 accuracy for Random Forest",
+      "7,096 championship observations",
       "38 predictive features",
-      "75 historical seasons",
+      "75 historical Formula 1 seasons",
+      "1,538 exported test prediction records across two models",
+      "51 successful data validation checks",
+      "Publicly deployed interactive analytics dashboard",
     ],
 
     note:
-      "Reported test accuracy includes all four season checkpoints, including the completed-season checkpoint.",
+      "The current implementation uses historical Formula 1 data from 1950 through 2024, with held-out testing on seasons from 2013 through 2024. Predictions are generated at 25%, 50%, and 75% season checkpoints. Displayed model scores are not calibrated championship probabilities. The dashboard currently uses precomputed machine learning results rather than live inference.",
 
     futureWork: [
-      "Incorporate the 2025 and 2026 seasons.",
-      "Evaluate performance separately at early-season checkpoints.",
-      "Investigate changes in prediction performance across regulation eras.",
+      "Incorporate the 2025 and 2026 Formula 1 seasons.",
+      "Expand predictive analytics to Formula 2 and Formula 3.",
+      "Integrate Formula E, IndyCar, NASCAR, MotoGP, and the World Endurance Championship.",
+      "Develop series-specific feature engineering and machine learning models.",
+      "Implement a backend API for dynamic championship predictions.",
+      "Automate motorsport data collection and model updates.",
+      "Investigate prediction performance across different regulation eras.",
+      "Explore model calibration and additional predictive algorithms.",
     ],
 
-    github: null,
-    demo: null,
+    github:
+      "https://github.com/love24-code/projects/tree/main/Motorsport%20predictor",
+
+    demo:
+      "https://grid-intelligence-ten.vercel.app/",
+
     image: null,
+
+    interactive: true,
+
+    embedUrl:
+      "https://grid-intelligence-ten.vercel.app/",
+
+    metrics: [
+      {
+        label: "Top-1 Accuracy",
+        value: "80.56%",
+      },
+      {
+        label: "Random Forest Top-3 Accuracy",
+        value: "100%",
+      },
+      {
+        label: "Observations",
+        value: "7,096",
+      },
+      {
+        label: "Predictive Features",
+        value: "38",
+      },
+    ],
   },
+
 
   {
     id: "nba-shot-prediction",
